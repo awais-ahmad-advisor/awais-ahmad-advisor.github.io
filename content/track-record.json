@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "slug": "goods-receiving-control",
+      "title": "Goods receiving control",
+      "sector": "Retail operations",
+      "hook": "Finding one goods receipt took 20–30 minutes. Some were never found.",
+      "clientStatus": "Own operation, while employed. Before the advisory practice.",
+      "hurt": "Every goods receipt went into a pile. When a question came up — did this shipment arrive? Was the quantity right? — someone had to dig through stacks. Finding one receipt took 20–30 minutes. Some were never found.",
+      "changed": "Every receipt became searchable instantly. Staff stopped digging. Managers stopped waiting. Questions got answered on the spot.",
+      "before": "20–30 minutes to find one receipt",
+      "after": "Under 1 second",
+      "result": "Under 1 second to find any receipt. No more lost paperwork.",
+      "period": "In daily use",
+      "limitations": "Before-and-after times come from daily work on the floor, not a formal time study.",
+      "disclosure": "Company, people and data are kept confidential under company rules.",
+      "featured": true
+    },
+    {
+      "slug": "approval-document-vault",
+      "title": "Approval document vault",
+      "sector": "Retail operations",
+      "hook": "Audit asked for one signed approval. It took hours to find. Some were lost entirely.",
+      "clientStatus": "Own operation, while employed. Before the advisory practice.",
+      "hurt": "Signed approval documents for disposals and returns were scattered — folders, emails, desks, drawers. When audit asked for proof, it took hours to find one document. Some were lost entirely.",
+      "changed": "Every signed approval is in one place. Searchable. Organised. Ready for any audit question.",
+      "before": "Hours to find one signed approval",
+      "after": "Seconds",
+      "result": "Seconds to find any signed approval. Audit-ready from day one.",
+      "period": "In daily use",
+      "limitations": "Before-and-after times come from daily work on the floor, not a formal time study.",
+      "disclosure": "Company, people and data are kept confidential under company rules.",
+      "featured": true
+    },
+    {
+      "slug": "handheld-device-tracker",
+      "title": "Handheld device tracker",
+      "sector": "Retail operations",
+      "hook": "A dead handheld scanner mid-shift stopped the work until someone found a replacement.",
+      "clientStatus": "Own operation, while employed. Before the advisory practice.",
+      "hurt": "Handheld scanning devices across the operation — nobody knew which ones were working, which were dead, which were missing. A dead device in the middle of a shift meant the work stopped until someone found a replacement.",
+      "changed": "Every device is visible — where it is, whether it's working, whether the battery is dying. Problems show up before they disrupt the shift.",
+      "before": "Dead devices found mid-shift",
+      "after": "2 minutes to catch one",
+      "result": "2 minutes to catch a dead device. Full visibility across the fleet.",
+      "period": "In daily use",
+      "limitations": "Before-and-after times come from daily work on the floor, not a formal time study.",
+      "disclosure": "Company, people and data are kept confidential under company rules.",
+      "featured": true
+    }
+  ]
+}

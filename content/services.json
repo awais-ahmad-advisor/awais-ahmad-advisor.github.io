@@ -1,0 +1,78 @@
+{
+  "items": [
+    {
+      "slug": "opportunity-assessment",
+      "name": "Technology & AI Opportunity Assessment",
+      "timing": "2–3 weeks, fixed scope",
+      "summary": "Find out which problem is worth solving first, what it will really cost, and whether to buy, defer or avoid.",
+      "problem": "You're being pitched software or AI, or you know something is costing you every day, but you can't tell which fix is worth paying for.",
+      "deliverables": [
+        "Workflow map showing delays, rework, manual handoffs and information gaps",
+        "Prioritised list of opportunities scored by business value, feasibility, data readiness, risk and time to result",
+        "Inventory of current systems, licences and duplicate spending",
+        "Buy, defer or avoid recommendation",
+        "Three-year total-cost model: licences, implementation, training, integration and support",
+        "Security and data-handling review",
+        "Phased roadmap with owners, milestones and success measures",
+        "Executive presentation and plain-language decision memo"
+      ],
+      "process": ["Discovery call", "On-site or remote workflow walk-through", "Baseline measurement", "Options and cost model", "Decision memo and presentation"],
+      "pricingNote": "Fixed fee, agreed in writing before work starts.",
+      "featured": true
+    },
+    {
+      "slug": "vendor-selection",
+      "name": "Vendor Selection & Procurement Support",
+      "timing": "Scoped per purchase",
+      "summary": "Choose the right vendor or partner with a documented, defensible comparison.",
+      "problem": "Every vendor says they're the right fit. References are thin, integration costs appear late, and the contract favours them.",
+      "deliverables": [
+        "Requirements matrix written in business terms",
+        "Weighted evaluation scorecard",
+        "Demo scripts so vendors show your workflow, not their best case",
+        "Reference-check questions",
+        "Security questionnaire",
+        "Contract review checklist",
+        "Written recommendation comparing at least two options, including keeping the current system"
+      ],
+      "process": ["Agree requirements", "Shortlist", "Scripted demos", "Reference and security checks", "Recommendation"],
+      "pricingNote": "Fixed fee, agreed in writing before work starts.",
+      "featured": true
+    },
+    {
+      "slug": "adoption-pilot",
+      "name": "Adoption Pilot & Implementation Oversight",
+      "timing": "6–8 week pilot",
+      "summary": "Prove it works on one workflow, with your people, before you scale the spend.",
+      "problem": "Tools get bought and then sit unused. Scope grows, deadlines slip, and nobody can say whether it worked.",
+      "deliverables": [
+        "One workflow piloted end to end",
+        "Baseline measured before the change",
+        "Staff trained and new procedures documented",
+        "Delivery partner held to scope and acceptance criteria",
+        "User testing and handover documentation",
+        "Results measured against the baseline, with a scale-or-stop recommendation"
+      ],
+      "process": ["Baseline", "Partner and scope set", "Build and test with users", "Train and hand over", "Measure and decide"],
+      "pricingNote": "Fixed fee for the pilot, agreed in writing. I'm paid by you, not by the delivery partner.",
+      "featured": true
+    },
+    {
+      "slug": "advisory-retainer",
+      "name": "Advisory Retainer",
+      "timing": "Monthly",
+      "summary": "An advisor on your side for every technology question that comes up after the first project.",
+      "problem": "New vendor calls keep coming, and the roadmap drifts once the first project is done.",
+      "deliverables": [
+        "Answers on vendor questions and proposals",
+        "Roadmap reviews",
+        "Pilot supervision",
+        "Staff training",
+        "Quarterly outcome reviews"
+      ],
+      "process": ["Agree scope and boundaries", "Monthly working sessions", "Quarterly outcome review"],
+      "pricingNote": "Monthly fee, scope agreed in writing.",
+      "featured": true
+    }
+  ]
+}

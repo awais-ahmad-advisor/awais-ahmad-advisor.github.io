@@ -1,0 +1,10 @@
+{
+  "items": [
+    { "q": "What does an engagement cover?", "a": "Each engagement has a written scope: what you receive, how long it takes and which decision it lets you make. The Opportunity Assessment runs 2–3 weeks. A pilot runs 6–8 weeks on one workflow." },
+    { "q": "How are fees set?", "a": "Assessments, vendor selection and pilots are fixed fees agreed in writing before work starts. The retainer is a monthly fee with agreed boundaries. The first 30-minute call is free." },
+    { "q": "Are you independent of vendors?", "a": "I act for the client, not for any vendor. If I have a relationship with a vendor or technical partner I recommend, I name it, and any fee or benefit, in writing before you decide. You choose the vendor. \"Don't buy\" is always a valid finding." },
+    { "q": "Do you write the software yourself?", "a": "No. I diagnose, specify and oversee. Vetted technical partners build, and I hold them to scope, acceptance criteria and handover. You'll always know who is doing what." },
+    { "q": "What does the free call include?", "a": "A 30-minute conversation about one problem or one proposal, and a first view of where the risk sits. A custom roadmap, vendor shortlist, security review or implementation plan is paid work." },
+    { "q": "How do you handle confidential information?", "a": "Your data, names and figures stay confidential. Any case study is anonymised and published only with your approval." }
+  ]
+}

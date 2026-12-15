@@ -1,0 +1,87 @@
+{
+  "heroHeading": "Before you buy software or AI, know it will fix the problem you actually have.",
+  "heroSub": "I help business owners diagnose operational bottlenecks, choose technology that fits their existing systems and staff, and oversee adoption so the investment produces measurable results.",
+  "heroPrimary": "Book a 30-minute discovery call",
+  "heroSecondary": "See the assessments",
+  "problemHeading": "Every vendor is selling. Nobody is checking for you.",
+  "problemIntro": "Software and AI are being sold to businesses from every direction. The vendor wants the sale. The developer wants the build. The owner carries the cost if it doesn't fit. These are the decisions I take responsibility for, on your side of the table.",
+  "decisions": [
+    {
+      "question": "Which problem should we solve first?",
+      "pain": "Too many symptoms, unclear priorities, failed pilots",
+      "answer": "Workflow diagnosis, prioritisation, baseline measurement"
+    },
+    {
+      "question": "Should we buy, build, defer or replace?",
+      "pain": "Vendor pressure, duplicate tools, unclear return",
+      "answer": "Requirements, options analysis, total-cost model"
+    },
+    {
+      "question": "Which vendor or partner should we choose?",
+      "pain": "Conflicting claims, weak references, hidden integration costs",
+      "answer": "Weighted evaluation, security review, reference checks"
+    },
+    {
+      "question": "How will this fit our systems and staff?",
+      "pain": "Manual workarounds, data silos, staff resistance",
+      "answer": "Process redesign, integration planning, adoption support"
+    },
+    {
+      "question": "Who is accountable for delivery?",
+      "pain": "Scope creep, missed milestones, unclear acceptance",
+      "answer": "Implementation oversight, acceptance criteria, quality control"
+    },
+    {
+      "question": "Did the investment work?",
+      "pain": "No baseline, anecdotal reporting, unclear payback",
+      "answer": "Outcome measurement, case study, scale-or-stop decision"
+    }
+  ],
+  "stats": [
+    {
+      "figure": "17.8%",
+      "label": "of the world's working-age population used generative AI in Q1 2026, up from 16.3% the quarter before.",
+      "source": "Microsoft, Global AI Diffusion Report, May 2026",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026/"
+    },
+    {
+      "figure": "20% vs 52%",
+      "label": "of firms with 10+ employees used AI in 2025, against 52% of firms with 250+. Smaller firms cite skills, cost and fitting AI into existing systems.",
+      "source": "OECD estimate for member countries, 2025",
+      "url": ""
+    }
+  ],
+  "method": [
+    {
+      "step": "Diagnose",
+      "text": "Walk the workflow. Find where time, money and accuracy are lost. Measure the baseline before anything is bought."
+    },
+    {
+      "step": "Specify",
+      "text": "Write down what the business actually needs, in plain language, including what must work with today's systems and staff."
+    },
+    {
+      "step": "Select",
+      "text": "Compare at least two real options, including keeping what you have. Score them on fit, three-year cost, security and support."
+    },
+    {
+      "step": "Oversee",
+      "text": "Hold the delivery partner to scope and acceptance criteria. Train the people who will use it. Measure against the baseline."
+    }
+  ],
+  "fitFor": [
+    "Businesses of roughly 10 to 200 people with real operational complexity",
+    "An owner or executive who can approve the spend",
+    "A costly problem in inventory, receiving, scheduling, documents, reporting, customer response or disconnected systems",
+    "Pressure to buy software or AI, and no one independent to check it"
+  ],
+  "fitNot": [
+    "Anyone looking for a developer to hire by the hour",
+    "Anyone wanting AI because competitors have it, without a problem to solve",
+    "Anyone who wants a decision already made signed off without scrutiny"
+  ],
+  "founderHeading": "Learned on the floor, not from a slide deck.",
+  "founderText": "I've worked in three kinds of operation: a pharmaceutical distributor, a hypermarket opened from zero, and a large national retail chain where I spent three years in inventory and goods receiving. I've seen how receipts, shipments, devices and approvals actually move, and where they get stuck.\n\nI diagnose, specify and oversee. Vetted technical partners build. I'll tell you plainly what I do myself and where a partner does the work.",
+  "ctaHeading": "Have a technology decision on the table?",
+  "ctaText": "Thirty minutes, no charge. Bring the problem or the vendor proposal. You'll leave knowing the right questions to ask before you sign."
+}

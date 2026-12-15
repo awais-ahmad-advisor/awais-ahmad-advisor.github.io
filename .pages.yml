@@ -1,0 +1,203 @@
+# Admin panel configuration for Pages CMS (https://pagescms.org)
+# Sign in with GitHub, open this repository, and every section below
+# appears as an editable form. Saving a form commits the change to GitHub,
+# which keeps full version history and a backup of every edit.
+
+media:
+  input: assets/images
+  output: assets/images
+
+content:
+  - name: assessments
+    label: Assessments (consulting work)
+    type: file
+    path: content/assessments.json
+    format: json
+    fields:
+      - name: items
+        label: Assessments
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "Web address (lowercase-with-hyphens, never change after publishing)", type: string, required: true }
+          - { name: title, label: Title, type: string, required: true }
+          - { name: sector, label: Sector, type: string }
+          - { name: hook, label: "Hook (one or two sentences from the real problem)", type: text }
+          - { name: clientStatus, label: "Client status (named or anonymised)", type: string }
+          - { name: question, label: The decision on the table, type: text }
+          - { name: hurt, label: Where it hurt, type: text }
+          - { name: scope, label: What was examined, type: string, list: true }
+          - { name: evidence, label: Evidence used, type: string, list: true }
+          - { name: before, label: Before (short), type: string }
+          - { name: after, label: After (short), type: string }
+          - { name: result, label: The result, type: text }
+          - { name: format, label: Format, type: string }
+          - { name: period, label: Period, type: string }
+          - { name: limitations, label: Limitations, type: text }
+          - { name: disclosure, label: Confidentiality note, type: string }
+          - { name: featured, label: Lead the home-page proof band, type: boolean }
+
+  - name: track-record
+    label: Operational track record (employment results)
+    type: file
+    path: content/track-record.json
+    format: json
+    fields:
+      - name: items
+        label: Case studies
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "Web address (lowercase-with-hyphens, never change after publishing)", type: string, required: true }
+          - { name: title, label: Title, type: string, required: true }
+          - { name: sector, label: Sector, type: string }
+          - { name: hook, label: "Hook (one sentence from the real problem)", type: text }
+          - { name: clientStatus, label: Context, type: string }
+          - { name: hurt, label: Where it hurt, type: text }
+          - { name: changed, label: What changed, type: text }
+          - { name: before, label: Before (short), type: string }
+          - { name: after, label: After (short), type: string }
+          - { name: result, label: The result, type: text }
+          - { name: period, label: Measurement period, type: string }
+          - { name: limitations, label: Limitations, type: text }
+          - { name: disclosure, label: Confidentiality note, type: string }
+          - { name: featured, label: Show on home page, type: boolean }
+
+  - name: case-studies
+    label: Client case studies (real paid clients only, with permission)
+    type: file
+    path: content/case-studies.json
+    format: json
+    fields:
+      - name: items
+        label: Case studies
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "Web address (lowercase-with-hyphens)", type: string, required: true }
+          - { name: title, label: Title, type: string, required: true }
+          - { name: sector, label: Sector, type: string }
+          - { name: hook, label: Hook, type: text }
+          - { name: clientStatus, label: "Client status (named or anonymised)", type: string }
+          - { name: hurt, label: Where it hurt, type: text }
+          - { name: changed, label: What changed, type: text }
+          - { name: before, label: Before (short), type: string }
+          - { name: after, label: After (short), type: string }
+          - { name: result, label: The result, type: text }
+          - { name: period, label: Measurement period, type: string }
+          - { name: limitations, label: Limitations, type: text }
+          - { name: disclosure, label: Confidentiality note, type: string }
+
+  - name: services
+    label: Services
+    type: file
+    path: content/services.json
+    format: json
+    fields:
+      - name: items
+        label: Services
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "Web address (lowercase-with-hyphens)", type: string, required: true }
+          - { name: name, label: Service name, type: string, required: true }
+          - { name: timing, label: Timing, type: string }
+          - { name: summary, label: One-line summary, type: text }
+          - { name: problem, label: The problem it solves, type: text }
+          - { name: deliverables, label: What the client receives, type: string, list: true }
+          - { name: process, label: How it runs (steps), type: string, list: true }
+          - { name: pricingNote, label: Fees note, type: string }
+          - { name: featured, label: Show on home page, type: boolean }
+
+  - name: insights
+    label: Insights (articles)
+    type: file
+    path: content/insights.json
+    format: json
+    fields:
+      - name: items
+        label: Articles
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "Web address (lowercase-with-hyphens)", type: string, required: true }
+          - { name: title, label: Title, type: string, required: true }
+          - { name: date, label: Publish date, type: string }
+          - { name: summary, label: Summary, type: text }
+          - { name: body, label: "Article (leave a blank line between paragraphs)", type: text }
+
+  - name: faq
+    label: FAQ
+    type: file
+    path: content/faq.json
+    format: json
+    fields:
+      - name: items
+        label: Questions
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Question, type: string }
+          - { name: a, label: Answer, type: text }
+
+  - name: home
+    label: Home page
+    type: file
+    path: content/home.json
+    format: json
+    fields:
+      - { name: heroHeading, label: Hero headline, type: text }
+      - { name: heroSub, label: Hero subheading, type: text }
+      - { name: heroPrimary, label: Main button text, type: string }
+      - { name: heroSecondary, label: Second button text, type: string }
+      - { name: problemHeading, label: Problem heading, type: string }
+      - { name: problemIntro, label: Problem intro, type: text }
+      - name: decisions
+        label: Buyer decisions table
+        type: object
+        list: true
+        fields:
+          - { name: question, label: Decision, type: string }
+          - { name: pain, label: The pain, type: string }
+          - { name: answer, label: What you get, type: string }
+      - name: stats
+        label: Market figures (always give a source)
+        type: object
+        list: true
+        fields:
+          - { name: figure, label: Figure, type: string }
+          - { name: label, label: Explanation, type: text }
+          - { name: source, label: Source, type: string }
+          - { name: url, label: Source link, type: string }
+      - name: method
+        label: Method steps
+        type: object
+        list: true
+        fields:
+          - { name: step, label: Step, type: string }
+          - { name: text, label: Description, type: text }
+      - { name: fitFor, label: Good fit, type: string, list: true }
+      - { name: fitNot, label: Not a fit, type: string, list: true }
+      - { name: founderHeading, label: Founder heading, type: string }
+      - { name: founderText, label: "Founder text (blank line between paragraphs)", type: text }
+      - { name: ctaHeading, label: Yellow band heading, type: string }
+      - { name: ctaText, label: Yellow band text, type: text }
+
+  - name: settings
+    label: Site settings
+    type: file
+    path: content/settings.json
+    format: json
+    fields:
+      - { name: brand, label: Name, type: string }
+      - { name: role, label: Role line, type: string }
+      - { name: siteUrl, label: "Site address, e.g. https://name.github.io/awaisahmad/ (enables search sitemap and link previews)", type: string }
+      - { name: email, label: Email, type: string }
+      - { name: responseTime, label: "Reply promise, e.g. I reply within two working days (leave empty to hide)", type: string }
+      - { name: linkedin, label: LinkedIn URL, type: string }
+      - { name: linkedinFollowers, label: LinkedIn followers, type: string }
+      - { name: location, label: Location line, type: string }
+      - { name: photo, label: Portrait photo, type: image }
+      - { name: seoTitle, label: Search title, type: string }
+      - { name: seoDescription, label: Search description, type: text }
+      - { name: disclosure, label: Independence and referral disclosure, type: text }
