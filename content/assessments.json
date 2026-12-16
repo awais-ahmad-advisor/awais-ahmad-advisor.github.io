@@ -2,7 +2,7 @@
   "items": [
     {
       "slug": "freight-document-verification-spain",
-      "title": "Document verification advisory, freight forwarding, Spain",
+      "title": "Document verification assessment, freight forwarding, Spain",
       "sector": "Freight forwarding",
       "hook": "One mismatched document can hold a shipment at customs. The firm was paying for software built for the whole industry, not for the way it actually works.",
       "clientStatus": "A freight forwarding firm in Spain. Client name confidential.",
@@ -43,19 +43,18 @@
           "url": "https://eur-lex.europa.eu/eli/reg/2013/952/oj"
         }
       ],
-      "format": "Advisory work: diagnosis, recommendation, decision support and partner sourcing. No formal written report.",
+      "format": "Assessment, decision support and partner sourcing",
       "period": "",
       "limitations": "Time and cost savings after the new system goes live have not been measured yet.",
       "disclosure": "Client and partner names are kept confidential.",
-      "featured": true,
-      "kind": "Advisory work"
+      "featured": true
     },
     {
       "slug": "morocco-e-government-assessment",
       "title": "E-government digitisation assessment, Morocco",
       "sector": "Public sector",
       "hook": "One city paid $620,000 before delivery and got nothing. This project was about to proceed without an independent check.",
-      "clientStatus": "Requested by an international consultant working with public-sector partners. Client details confidential.",
+      "clientStatus": "Commissioned through an international consultant working with public-sector partners. Client details confidential.",
       "question": "Is the proposed deployment model ready to proceed, and which documented failures from other countries must not be repeated?",
       "hurt": "A government digitisation project was about to proceed without an independent check. Similar projects in other countries had failed — one city paid $620,000 before delivery and got nothing.",
       "scope": [
@@ -78,8 +77,7 @@
       "disclosure": "Client and partner names are kept confidential.",
       "featured": true,
       "recommendation": "",
-      "context": [],
-      "kind": "Assessment"
+      "context": []
     }
   ]
 }
