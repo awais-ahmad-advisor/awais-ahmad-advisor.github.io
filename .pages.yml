@@ -9,7 +9,7 @@ media:
 
 content:
   - name: assessments
-    label: Assessments (consulting work)
+    label: Assessments and advisory work
     type: file
     path: content/assessments.json
     format: json
@@ -20,6 +20,7 @@ content:
         list: true
         fields:
           - { name: slug, label: "Web address (lowercase-with-hyphens, never change after publishing)", type: string, required: true }
+          - { name: kind, label: "Type (Assessment or Advisory work)", type: string }
           - { name: title, label: Title, type: string, required: true }
           - { name: sector, label: Sector, type: string }
           - { name: hook, label: "Hook (one or two sentences from the real problem)", type: text }
