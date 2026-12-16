@@ -19,9 +19,11 @@ let R = ''; // relative prefix to site root for the page being written
 const L = p => { const href = R + p; if (PREVIEW) return href + (p === '' || p.endsWith('/') ? 'index.html' : ''); return href || './'; };
 
 // ---------- shared pieces ----------
+const BOOK = S.whatsapp ? `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(S.whatsappText || '')}` : '';
+const bookAttrs = () => BOOK ? `href="${E(BOOK)}" target="_blank" rel="noopener"` : `href="${L('contact/')}"`;
 const ba = (b, a) => `<div class="ba"><div><small>Before</small><strong>${E(b)}</strong></div><div><small>After</small><strong>${E(a)}</strong></div></div>`;
-const primary = (cls = 'btn y') => `<a class="${cls}" href="${L('contact/')}">${E(H.heroPrimary)}</a>`;
-const ctaBand = () => `<section class="band cta"><div class="wrap"><div><h2>${E(H.ctaHeading)}</h2><p>${E(H.ctaText)}</p></div><a class="btn d" href="${L('contact/')}">${E(H.heroPrimary)}</a></div></section>`;
+const primary = (cls = 'btn y') => `<a class="${cls}" ${bookAttrs()}>${E(H.heroPrimary)}</a>`;
+const ctaBand = () => `<section class="band cta"><div class="wrap"><div><h2>${E(H.ctaHeading)}</h2><p>${E(H.ctaText)}</p></div><a class="btn d" ${bookAttrs()}>${E(H.heroPrimary)}</a></div></section>`;
 const photo = () => S.photo ? `<div class="photo"><img src="${L(S.photo)}" alt="Portrait of ${E(S.brand)}" width="800" height="1000" loading="lazy"></div>` : '';
 const svcRows = list => `<div class="rows">${list.map(s => `<a href="${L(`services/${s.slug}/`)}"><div><p class="lbl" style="margin-bottom:4px">${E(s.timing)}</p><h3>${E(s.name)}</h3></div><p>${E(s.summary)}</p><span class="go">Details →</span></a>`).join('')}</div>`;
 const callBox = () => (H.callPoints || []).length ? `<div class="callbox"><p class="cbh">On the call</p><ul>${H.callPoints.map(x => `<li>${E(x)}</li>`).join('')}</ul>${H.callNote ? `<p class="cbn">${E(H.callNote)}</p>` : ''}</div>` : '';
@@ -74,7 +76,7 @@ ${extraHead}
 <header><div class="wrap">
 <a class="mark" href="${L('')}">${E(S.brand)}<b>.</b></a>
 <nav id="site-nav" aria-label="Main">${navItems().map(([p, n]) => `<a href="${L(p)}"${active === p ? ' aria-current="page"' : ''}>${n}</a>`).join('')}<a class="dcall" href="${L('contact/')}"${active === 'contact/' ? ' aria-current="page"' : ''}>Contact</a></nav>
-<a class="btn y hbtn" href="${L('contact/')}">Book a call</a>
+<a class="btn y hbtn" ${bookAttrs()}>Book a call</a>
 <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
 </div></header>
 <div id="backdrop" hidden></div>
@@ -84,7 +86,7 @@ ${body}
 <footer><div class="wrap">
 <div><a class="mark" href="${L('')}">${E(S.brand)}<b style="color:var(--y)">.</b></a><p style="margin-top:12px">${E(S.role)}</p><p>${E(S.disclosure)}</p></div>
 <div><h4>Pages</h4><ul>${navItems().map(([p, n]) => `<li><a href="${L(p)}">${n}</a></li>`).join('')}<li><a href="${L('contact/')}">Contact</a></li></ul></div>
-<div><h4>Contact</h4><ul><li><a href="${E(S.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></li>${S.email ? `<li><a href="mailto:${E(S.email)}">${E(S.email)}</a></li>` : ''}<li>${E(S.location)}</li><li><a href="${L('evidence/')}">Evidence and sources</a></li><li><a href="${L('disclosure/')}">Disclosure policy</a></li><li><a href="${L('privacy/')}">Privacy</a></li></ul></div>
+<div><h4>Contact</h4><ul>${BOOK ? `<li><a href="${E(BOOK)}" target="_blank" rel="noopener">WhatsApp ${E(S.whatsappDisplay)}</a></li>` : ''}<li><a href="${E(S.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></li>${S.email ? `<li><a href="mailto:${E(S.email)}">${E(S.email)}</a></li>` : ''}<li>${E(S.location)}</li><li><a href="${L('evidence/')}">Evidence and sources</a></li><li><a href="${L('disclosure/')}">Disclosure policy</a></li><li><a href="${L('privacy/')}">Privacy</a></li></ul></div>
 <p class="base">© ${new Date().getFullYear()} ${E(S.firm || S.brand)}. Results are anonymised; company names, people and data are kept confidential.</p>
 </div></footer>
 <button type="button" id="to-top" class="to-top" hidden aria-label="Back to top">↑</button>
@@ -141,7 +143,7 @@ page('services/', () => shell({ route: 'services/', title: 'Services', active: '
   body: `<section class="band"><div class="wrap"><p class="lbl">Services</p><h1>Four ways to work together</h1><p class="muted">Most clients start with the assessment. Each step is a separate decision: you're never locked into the next one.</p>${svcRows(SV)}</div></section>${ctaBand()}` }));
 for (const s of SV) page(`services/${s.slug}/`, () => shell({ route: `services/${s.slug}/`, title: s.name, desc: s.summary, active: 'services/',
   body: `<section class="band"><div class="wrap"><p class="lbl"><a href="${L('services/')}">Services</a> / ${E(s.timing)}</p><h1>${E(s.name)}</h1><div class="detail"><div><p class="lead">${E(s.summary)}</p><h2>The problem it solves</h2><p>${E(s.problem)}</p><h2>What you receive</h2><ul>${s.deliverables.map(d => `<li>${E(d)}</li>`).join('')}</ul><h2>How it runs</h2><ol>${s.process.map(d => `<li>${E(d)}</li>`).join('')}</ol></div>
-<aside><dl><dt>Timing</dt><dd>${E(s.timing)}</dd><dt>Fees</dt><dd>${E(s.pricingNote)}</dd><dt>Independence</dt><dd>${E(S.disclosure)} <a href="${L('disclosure/')}">Policy</a></dd></dl><p style="margin-top:24px"><a class="btn y" href="${L('contact/')}">Discuss this service</a></p></aside></div></div></section>` }));
+<aside><dl><dt>Timing</dt><dd>${E(s.timing)}</dd><dt>Fees</dt><dd>${E(s.pricingNote)}</dd><dt>Independence</dt><dd>${E(S.disclosure)} <a href="${L('disclosure/')}">Policy</a></dd></dl><p style="margin-top:24px"><a class="btn y" ${bookAttrs()}>Discuss this service</a></p></aside></div></div></section>` }));
 
 // ---------- Assessments ----------
 page('assessments/', () => shell({ route: 'assessments/', title: 'Assessments', active: 'assessments/', desc: 'Independent technology and digitisation assessments: the decision, the scope examined, the evidence and the limits.',
@@ -154,7 +156,7 @@ for (const a of AS) page(`assessments/${a.slug}/`, () => shell({ route: `assessm
 <h2>The decision on the table</h2><p>${E(a.question)}</p><h2>Where it hurt</h2>${P(a.hurt)}<h2>What was examined</h2><ul class="ticks">${a.scope.map(x => `<li>${E(x)}</li>`).join('')}</ul>
 <h2>Evidence used</h2><ul>${a.evidence.map(x => `<li>${E(x)}</li>`).join('')}</ul>${a.recommendation ? `<h2>What I recommended</h2>${P(a.recommendation)}` : ''}<h2>The result</h2>${P(a.result)}
 ${(a.context || []).length ? `<h2>Why this matters across the industry</h2><ul class="ctx">${a.context.map(c => `<li>${E(c.text)} <a href="${E(c.url)}" target="_blank" rel="noopener">${E(c.source)}</a></li>`).join('')}</ul><p class="muted"><a href="${L('evidence/')}">All figures and sources →</a></p>` : ''}</div>
-<aside><dl><dt>Sector</dt><dd>${E(a.sector)}</dd><dt>Client</dt><dd>${E(a.clientStatus)}</dd><dt>Format</dt><dd>${E(a.format)}</dd>${a.period ? `<dt>Period</dt><dd>${E(a.period)}</dd>` : ''}<dt>Limits</dt><dd>${E(a.limitations)}</dd><dt>Confidentiality</dt><dd>${E(a.disclosure)}</dd></dl><div class="ctas" style="margin-top:24px"><a class="btn y" href="${L('contact/')}">Book a call</a><a class="btn" href="${L('services/opportunity-assessment/')}">About the assessment service</a></div></aside></div></div></section>${ctaBand()}` }));
+<aside><dl><dt>Sector</dt><dd>${E(a.sector)}</dd><dt>Client</dt><dd>${E(a.clientStatus)}</dd><dt>Format</dt><dd>${E(a.format)}</dd>${a.period ? `<dt>Period</dt><dd>${E(a.period)}</dd>` : ''}<dt>Limits</dt><dd>${E(a.limitations)}</dd><dt>Confidentiality</dt><dd>${E(a.disclosure)}</dd></dl><div class="ctas" style="margin-top:24px"><a class="btn y" ${bookAttrs()}>Book a call</a><a class="btn" href="${L('services/opportunity-assessment/')}">About the assessment service</a></div></aside></div></div></section>${ctaBand()}` }));
 
 // ---------- Client case studies (only once real client work exists) ----------
 if (CS.length) {
@@ -186,7 +188,7 @@ ${H.learnedHeading ? `<section class="band alt"><div class="wrap prose"><p class
 // ---------- Contact ----------
 page('contact/', () => shell({ route: 'contact/', title: 'Contact', active: 'contact/', desc: 'Book a free 30-minute discovery call about one technology decision or vendor proposal.',
   body: `<section class="band"><div class="wrap"><p class="lbl">Contact</p><h1>Book a 30-minute discovery call</h1><p class="lead">${E(H.ctaText)}</p><div class="contact">
-<div class="box"><h3>Message me on LinkedIn</h3><p>Send one line on the decision you're facing: the problem, the size of the business, and your timeline.</p><p><a class="btn y" href="${E(S.linkedin)}" target="_blank" rel="noopener">Open LinkedIn</a></p>${S.email ? `<h3 style="margin-top:28px">Or email</h3><p><a href="mailto:${E(S.email)}?subject=${encodeURIComponent('Discovery call')}"><strong>${E(S.email)}</strong></a></p>` : ''}${S.responseTime ? `<p class="muted">${E(S.responseTime)}</p>` : ''}${S.focus ? `<p class="muted">Focus: ${E(S.focus)}</p>` : ''}<p class="muted">${E(S.location)}</p></div>
+<div class="box">${BOOK ? `<h3>Message me on WhatsApp</h3><p>The fastest way to book the call. Tell me in one or two lines where your operation is losing time or money.</p><p><a class="btn y" ${bookAttrs()}>Open WhatsApp</a></p><p class="muted">${E(S.whatsappDisplay)}</p><h3 style="margin-top:28px">Or message me on LinkedIn</h3>` : '<h3>Message me on LinkedIn</h3>'}<p>Send one line on the decision you're facing: the problem, the size of the business, and your timeline.</p><p><a class="btn${BOOK ? '' : ' y'}" href="${E(S.linkedin)}" target="_blank" rel="noopener">Open LinkedIn</a></p>${S.email ? `<h3 style="margin-top:28px">Or email</h3><p><a href="mailto:${E(S.email)}?subject=${encodeURIComponent('Discovery call')}"><strong>${E(S.email)}</strong></a></p>` : ''}${S.responseTime ? `<p class="muted">${E(S.responseTime)}</p>` : ''}${S.focus ? `<p class="muted">Focus: ${E(S.focus)}</p>` : ''}<p class="muted">${E(S.location)}</p></div>
 <div class="box">${callBox()}<h3 style="margin-top:24px">What happens next</h3><ul class="ticks"><li>We agree a time for the 30-minute call</li><li>On the call: one problem or proposal, and where the risk sits</li><li>If there's a fit, you receive a written scope and fixed fee before any work starts</li><li>If there isn't, I'll say so</li></ul><p class="muted" style="margin-top:16px">The call is free. A custom roadmap, vendor shortlist or security review is paid work.</p></div>
 </div></div></section>` }));
 

@@ -227,6 +227,9 @@ content:
       - { name: role, label: Role line, type: string }
       - { name: siteUrl, label: "Site address, e.g. https://name.github.io/awaisahmad/ (enables search sitemap and link previews)", type: string }
       - { name: email, label: Email, type: string }
+      - { name: whatsapp, label: "WhatsApp number, digits only with country code (e.g. 923346737184)", type: string }
+      - { name: whatsappDisplay, label: WhatsApp number as shown on the site, type: string }
+      - { name: whatsappText, label: Ready message when someone taps Book, type: string }
       - { name: responseTime, label: "Reply promise, e.g. I reply within two working days (leave empty to hide)", type: string }
       - { name: linkedin, label: LinkedIn URL, type: string }
       - { name: linkedinFollowers, label: LinkedIn followers, type: string }
