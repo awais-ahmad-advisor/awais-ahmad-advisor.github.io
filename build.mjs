@@ -24,6 +24,7 @@ const primary = (cls = 'btn y') => `<a class="${cls}" href="${L('contact/')}">${
 const ctaBand = () => `<section class="band cta"><div class="wrap"><div><h2>${E(H.ctaHeading)}</h2><p>${E(H.ctaText)}</p></div><a class="btn d" href="${L('contact/')}">${E(H.heroPrimary)}</a></div></section>`;
 const photo = () => S.photo ? `<div class="photo"><img src="${L(S.photo)}" alt="Portrait of ${E(S.brand)}" width="800" height="1000" loading="lazy"></div>` : '';
 const svcRows = list => `<div class="rows">${list.map(s => `<a href="${L(`services/${s.slug}/`)}"><div><p class="lbl" style="margin-bottom:4px">${E(s.timing)}</p><h3>${E(s.name)}</h3></div><p>${E(s.summary)}</p><span class="go">Details →</span></a>`).join('')}</div>`;
+const callBox = () => (H.callPoints || []).length ? `<div class="callbox"><p class="cbh">On the call</p><ul>${H.callPoints.map(x => `<li>${E(x)}</li>`).join('')}</ul>${H.callNote ? `<p class="cbn">${E(H.callNote)}</p>` : ''}</div>` : '';
 const steps = () => `<div class="steps">${H.method.map(m => `<div><h3>${E(m.step)}</h3><p>${E(m.text)}</p></div>`).join('')}</div>`;
 const faq = () => FAQ.map(f => `<details><summary>${E(f.q)}</summary><p>${E(f.a)}</p></details>`).join('');
 const arg = () => H.argument ? `<section class="band"><div class="wrap"><p class="lbl">The real question</p><h2>${E(H.argument.heading)}</h2><p class="lead">${E(H.argument.intro)}</p><div class="arg">${H.argument.points.map(p => `<div><h3>${E(p.title)}</h3><p>${E(p.text)}</p>${p.evidence ? `<p class="evl"><strong>${E(p.evidence)}</strong><br><a href="${E(p.url)}" target="_blank" rel="noopener">${E(p.source)}</a></p>` : ''}</div>`).join('')}</div><p class="muted" style="margin-top:24px"><a href="${L('evidence/')}">All figures and sources →</a></p></div></section>` : '';
@@ -46,6 +47,7 @@ const navItems = () => [
   ...(CS.length ? [['case-studies/', 'Case studies']] : []), ['about/', 'About'], ...(IN.length ? [['insights/', 'Insights']] : [])];
 
 function shell({ route, title, desc, body, active, extraHead = '', script = '' }) {
+  body = body.replace(/>([^<]+)</g, (all, txt) => '>' + txt.replace(/\b(enterprise-level|30-minute|fit-for-purpose|client-side|operations-heavy|mid-sized|three-year|human-in-the-loop|e-government|follow-up|built-in)\b/gi, m => m.replace(/-/g, '\u2011')) + '<');
   const full = title ? `${title} | ${S.brand}` : S.seoTitle;
   const canon = S.siteUrl ? site + route : '';
   const og = S.siteUrl && S.photo ? site + S.photo : '';
@@ -110,7 +112,7 @@ page('', () => {
   return shell({
     route: '', title: '', active: '',
     extraHead: `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfessionalService', name: S.firm || S.brand, description: S.seoDescription, ...(S.siteUrl ? { url: site } : {}), ...(S.email ? { email: S.email } : {}), founder: { '@type': 'Person', name: S.brand, jobTitle: S.role, sameAs: [S.linkedin] }, areaServed: 'Worldwide' })}</script>`,
-    body: `<section class="band hero"><div class="wrap herogrid"><div><p class="lbl">${E(S.role)}</p><h1>${E(H.heroHeading)}</h1><p class="lead">${E(H.heroSub)}</p><div class="ctas">${primary()}<a class="btn" href="${L('assessments/')}">${E(H.heroSecondary)}</a></div>${H.heroSource ? `<p class="src"><a href="${L('evidence/')}">${E(H.heroSource)}</a></p>` : ''}</div>${photo()}</div></section>
+    body: `<section class="band hero"><div class="wrap herogrid"><div><p class="lbl">${E(S.role)}</p><h1>${E(H.heroHeading)}</h1><p class="lead">${E(H.heroSub)}</p><div class="ctas">${primary()}<a class="btn" href="${L('assessments/')}">${E(H.heroSecondary)}</a></div>${callBox()}${H.heroProof ? `<p class="proofline"><a href="${L('assessments/')}">${E(H.heroProof)}</a></p>` : ''}${H.heroSource ? `<p class="src"><a href="${L('evidence/')}">${E(H.heroSource)}</a></p>` : ''}</div>${photo()}</div></section>
 <section class="band proofband"><div class="wrap">
 ${lead ? `<div class="lead-proof"><div><p class="lbl">Assessment · ${E(lead.sector)}</p><p class="hook">${E(lead.hook)}</p><p>${E(lead.result)}</p><a href="${L(`assessments/${lead.slug}/`)}">Read the assessment →</a></div><div class="big">${ba(lead.before, lead.after)}</div></div>` : ''}
 ${minis.length ? `<p class="lbl" style="margin-top:32px">More assessments</p><div class="minis">${minis.map(t => `<a class="mini" href="${L(`assessments/${t.slug}/`)}"><h3>${E(t.title)}</h3>${ba(t.before, t.after)}</a>`).join('')}</div>${minis.length > 1 ? '<p class="swipe">Swipe for more →</p>' : ''}<p style="margin:20px 0 0"><a href="${L('assessments/')}">All assessments →</a></p>` : ''}
@@ -185,7 +187,7 @@ ${H.learnedHeading ? `<section class="band alt"><div class="wrap prose"><p class
 page('contact/', () => shell({ route: 'contact/', title: 'Contact', active: 'contact/', desc: 'Book a free 30-minute discovery call about one technology decision or vendor proposal.',
   body: `<section class="band"><div class="wrap"><p class="lbl">Contact</p><h1>Book a 30-minute discovery call</h1><p class="lead">${E(H.ctaText)}</p><div class="contact">
 <div class="box"><h3>Message me on LinkedIn</h3><p>Send one line on the decision you're facing: the problem, the size of the business, and your timeline.</p><p><a class="btn y" href="${E(S.linkedin)}" target="_blank" rel="noopener">Open LinkedIn</a></p>${S.email ? `<h3 style="margin-top:28px">Or email</h3><p><a href="mailto:${E(S.email)}?subject=${encodeURIComponent('Discovery call')}"><strong>${E(S.email)}</strong></a></p>` : ''}${S.responseTime ? `<p class="muted">${E(S.responseTime)}</p>` : ''}${S.focus ? `<p class="muted">Focus: ${E(S.focus)}</p>` : ''}<p class="muted">${E(S.location)}</p></div>
-<div class="box"><h3>What happens next</h3><ul class="ticks"><li>We agree a time for the 30-minute call</li><li>On the call: one problem or proposal, and where the risk sits</li><li>If there's a fit, you receive a written scope and fixed fee before any work starts</li><li>If there isn't, I'll say so</li></ul><p class="muted" style="margin-top:16px">The call is free. A custom roadmap, vendor shortlist or security review is paid work.</p></div>
+<div class="box">${callBox()}<h3 style="margin-top:24px">What happens next</h3><ul class="ticks"><li>We agree a time for the 30-minute call</li><li>On the call: one problem or proposal, and where the risk sits</li><li>If there's a fit, you receive a written scope and fixed fee before any work starts</li><li>If there isn't, I'll say so</li></ul><p class="muted" style="margin-top:16px">The call is free. A custom roadmap, vendor shortlist or security review is paid work.</p></div>
 </div></div></section>` }));
 
 // ---------- Disclosure & privacy ----------

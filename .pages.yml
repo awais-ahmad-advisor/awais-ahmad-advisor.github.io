@@ -161,6 +161,9 @@ content:
       - { name: heroPrimary, label: Main button text, type: string }
       - { name: heroSecondary, label: Second button text, type: string }
       - { name: heroSource, label: Source line under the buttons, type: string }
+      - { name: callPoints, label: What happens on the call (shown under the buttons), type: string, list: true }
+      - { name: callNote, label: Line under the call points, type: string }
+      - { name: heroProof, label: Recent work line on the first screen, type: string }
       - name: argument
         label: Main argument (enterprise-level control without enterprise spending)
         type: object

@@ -143,3 +143,9 @@ footer .base{grid-column:1/-1;border-top:1px solid #3A3934;padding-top:20px;colo
 @media(max-width:860px){.arg{grid-template-columns:minmax(0,1fr)}}
 
 .proofband .hook{font-size:clamp(26px,2.8vw,36px);max-width:30ch}
+
+/* Call explainer near buttons */
+.callbox{margin-top:20px;padding:14px 18px;border-left:4px solid var(--y);background:var(--alt);max-width:560px}
+.callbox .cbh{font-weight:600;margin:0 0 6px}.callbox ul{margin:0;padding-left:20px}.callbox li{margin:2px 0;font-size:15.5px}
+.callbox .cbn{margin:8px 0 0;font-size:14px;color:var(--stone)}
+.proofline{font-size:15px;margin:16px 0 0;max-width:60ch}.proofline a{text-decoration-color:var(--y)}

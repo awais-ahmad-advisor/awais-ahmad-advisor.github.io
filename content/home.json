@@ -1,7 +1,7 @@
 {
   "heroHeading": "Can your system tell you where your money is leaking?",
   "heroSub": "Spreadsheets and old software hide stock that doesn't match, payments nobody can trace and work that moves too slowly. A 2024 study found critical errors in 94% of business spreadsheets. I find the real problem first, then structure the change, so you get enterprise-level control without enterprise-level spending.",
-  "heroPrimary": "Book a 30-minute discovery call",
+  "heroPrimary": "Book my free 30-minute call",
   "heroSecondary": "See the assessments",
   "problemHeading": "Every vendor is selling. Nobody is checking for you.",
   "problemIntro": "Software and AI are being sold to businesses from every direction. The vendor wants the sale. The developer wants the build. The owner carries the cost if it doesn't fit. These are the decisions I take responsibility for, on your side of the table.",
@@ -118,5 +118,12 @@
     "Receipts nobody could find when a shipment was questioned, until any receipt could be found in under a second.",
     "Handheld devices dying mid-shift and stopping the work, until a dead device was caught within two minutes.",
     "Signed approvals scattered across desks and email when audit asked, until any approval could be found in seconds."
-  ]
+  ],
+  "callPoints": [
+    "Where your operation is losing time or money",
+    "What it costs you if nothing changes",
+    "Whether technology is the fix, or not"
+  ],
+  "callNote": "No charge. No sales pitch.",
+  "heroProof": "Recent work: document checks for a freight forwarder in Spain, and an e-government assessment in Morocco."
 }
