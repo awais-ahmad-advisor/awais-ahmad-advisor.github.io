@@ -1,6 +1,55 @@
 {
   "items": [
     {
+      "slug": "freight-document-verification-spain",
+      "title": "Document verification assessment, freight forwarding, Spain",
+      "sector": "Freight forwarding",
+      "hook": "One mismatched document can hold a shipment at customs. The firm was paying for software built for the whole industry, not for the way it actually works.",
+      "clientStatus": "A freight forwarding firm in Spain. Client name confidential.",
+      "question": "Where is the firm losing the most time, and should it keep paying for generic software, move to an expensive enterprise platform, or build something that fits?",
+      "hurt": "Every shipment moves with several documents: bill of lading, commercial invoice, packing list, customs declaration. Staff checked them against each other by hand. One detail that didn't match could turn into a customs delay, a fine and extra cost.\n\nThe firm already had software, but it was built for the whole industry, not for its own workflow. Smaller forwarders face the same document problems as large ones and pay solution providers for systems that don't fit, so much of that spend is wasted.",
+      "scope": [
+        "How documents move through the firm, from receipt to customs filing",
+        "Where verification time goes, and what a mismatch costs",
+        "Whether the current software fits the firm's actual workflow",
+        "The options: keep the current system, move to an enterprise platform, or build something specific"
+      ],
+      "evidence": [
+        "The firm's own document workflow and current systems"
+      ],
+      "recommendation": "A system built for this firm's workflow that reads each shipment's documents, cross-checks them and flags any mismatch, with a person reviewing and approving every flagged case before it goes forward.",
+      "before": "Generic software, documents checked by hand",
+      "after": "Decision made, fit-for-purpose system sourced",
+      "result": "The client decided against paying for a large enterprise platform and chose to build what its workflow actually needs. I sourced a local Spanish technology firm to develop it, and coordinated with the client through the decisions.",
+      "context": [
+        {
+          "text": "20–40% of European customs delays are caused by avoidable classification or documentation errors (industry estimate from customs brokers' experience).",
+          "source": "BCG and Customs Support Group, 2025",
+          "url": "https://www.bcg.com/publications/2025/hidden-power-customs-management-global-trade"
+        },
+        {
+          "text": "57% of logistics executives reported shipment delays in the past year tied to document errors (vendor survey of 162 companies).",
+          "source": "Deep Current survey, 2025, reported by Trans.info",
+          "url": "https://trans.info/en/logistics-paperwork-442390"
+        },
+        {
+          "text": "In Spain, an inaccurate customs declaration is fined at 1 per 1,000 of the goods' value, from €100 to €6,000, with a €600 minimum for an entry summary declaration. Where tax goes unpaid, penalties run from 50% to 150%.",
+          "source": "Ley 58/2003, General Tax Law, Arts. 191 and 199.7",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186"
+        },
+        {
+          "text": "Whoever files a customs declaration is responsible for the accuracy of the information and of the supporting documents.",
+          "source": "Union Customs Code, Regulation (EU) 952/2013, Art. 15(2)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2013/952/oj"
+        }
+      ],
+      "format": "Assessment, decision support and partner sourcing",
+      "period": "",
+      "limitations": "Time and cost savings after the new system goes live have not been measured yet.",
+      "disclosure": "Client and partner names are kept confidential.",
+      "featured": true
+    },
+    {
       "slug": "morocco-e-government-assessment",
       "title": "E-government digitisation assessment, Morocco",
       "sector": "Public sector",
@@ -26,7 +75,9 @@
       "period": "September 2026",
       "limitations": "This was an assessment. The decision and any later results belong to the client.",
       "disclosure": "Client and partner names are kept confidential.",
-      "featured": true
+      "featured": true,
+      "recommendation": "",
+      "context": []
     }
   ]
 }

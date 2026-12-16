@@ -7,8 +7,12 @@
       "a": "Because the person selling the tool gets paid when you sign, not when it works. I'm paid by you to check whether it fits your operation, your people and your budget before the money is spent. If the right answer is \"don't buy\", you hear it."
     },
     {
+      "q": "Do we need an enterprise system like the big companies?",
+      "a": "Usually not. Enterprise platforms are built for every company in an industry, and much of what you pay for never gets used: across 615 software products, 80% of features were rarely or never used. If a system built for your problem gives you the control you need for far less, that's the better buy."
+    },
+    {
       "q": "We've run on Excel and the same software for years. What's wrong with that?",
-      "a": "It still works, and that's the danger. Manual sheets and old systems hide where money leaks: stock that doesn't match, payments nobody can trace, reports that take days and still don't agree. A 2024 study found critical errors in 94% of the business spreadsheets it examined. You can't fix what your tools can't show you."
+      "a": "It still works, and that's the danger. Manual sheets and old systems hide where money leaks: stock that doesn't match, payments nobody can trace, reports that take days and still don't agree. A 2024 review of 35 years of research found that 94% of spreadsheets used in business decisions contain errors. You can't fix what your tools can't show you."
     },
     {
       "q": "Our old system makes us depend on one supplier. Is that normal?",
@@ -16,7 +20,7 @@
     },
     {
       "q": "We already paid for software nobody uses. Why would this be different?",
-      "a": "You're not alone. In one of the largest datasets on business software, only about half of paid licences were actually in use. Tools fail when they're bought before the problem is understood. I start with the problem on the floor, then decide whether any tool is needed at all."
+      "a": "You're not alone. In one of the largest datasets on business software, only about half of paid licences were in use. Usually it isn't the people. Teams are busy with daily operations, the system feels unfamiliar, and nobody has time to learn it: 56% of workers say they're too buried in manual work to learn new tools. Often the fix is a simpler workflow and real training, not another purchase."
     },
     {
       "q": "Our competitors are using new technology. Are we too late?",

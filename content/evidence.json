@@ -6,11 +6,11 @@
       "items": [
         {
           "claim": "Most business spreadsheets contain critical errors",
-          "figure": "94% of business spreadsheets examined had critical errors",
+          "figure": "94% of spreadsheets used in business decision-making contain errors",
           "source": "Frontiers of Computer Science study, reported by Phys.org",
           "url": "https://phys.org/news/2024-08-business-spreadsheets-critical-errors.html",
           "year": "2024",
-          "note": "Academic study of spreadsheets used in important business applications."
+          "note": "A review of 35.5 years of published research on spreadsheet errors, led by Prof. Pak-Lok Poon."
         },
         {
           "claim": "Field audits found the same pattern earlier",
@@ -55,8 +55,16 @@
       ]
     },
     {
-      "title": "Money spent on technology that doesn't deliver",
+      "title": "Paying for more than you use",
       "items": [
+        {
+          "claim": "Most software features go unused",
+          "figure": "80% of features in the average software product are rarely or never used",
+          "source": "Pendo Feature Adoption Report",
+          "url": "https://www.pendo.io/resources/the-2019-feature-adoption-report/",
+          "year": "2019",
+          "note": "Vendor data from 615 software products. Old, but the largest public study of feature use."
+        },
         {
           "claim": "Much paid-for software goes unused",
           "figure": "Companies used 49% of provisioned licences",
@@ -72,6 +80,27 @@
           "url": "https://six.ms/blog/erp-implementation-failures/",
           "year": "2024",
           "note": "Consultancy survey of 131 organisations."
+        }
+      ]
+    },
+    {
+      "title": "Why teams don't use the tools they have",
+      "items": [
+        {
+          "claim": "No time to learn",
+          "figure": "56% of workers say they're so buried in manual tasks they have no time to learn the tools meant to free them",
+          "source": "Docebo research, reported by Fast Company",
+          "url": "https://www.fastcompany.com/91543359/85-of-workers-cant-connect-ai-training-to-their-job",
+          "year": "2026",
+          "note": "Vendor research by a learning-software company."
+        },
+        {
+          "claim": "Adoption is a top obstacle for small businesses",
+          "figure": "A third of SMBs flag user adoption as a major obstacle",
+          "source": "IDC",
+          "url": "https://www.idc.com/resource-center/blog/from-wait-and-see-to-all-in-how-smbs-are-rewriting-their-ai-story/",
+          "year": "2026",
+          "note": "Global SMB survey."
         }
       ]
     },
@@ -159,6 +188,83 @@
           "url": "https://cmsrjournal.com/index.php/Journal/article/view/832/617",
           "year": "2026",
           "note": "Single academic study across three provinces. Not comparable with the 23% figure above."
+        }
+      ]
+    },
+    {
+      "title": "Freight documents and customs",
+      "items": [
+        {
+          "claim": "Avoidable errors cause customs delays",
+          "figure": "20–40% of European customs delays are caused by avoidable classification or documentation errors; clearance averages 2–3 days",
+          "source": "BCG and Customs Support Group",
+          "url": "https://www.bcg.com/publications/2025/hidden-power-customs-management-global-trade",
+          "year": "2025",
+          "note": "Based on customs brokers' experience, not a measured study."
+        },
+        {
+          "claim": "Document errors delay shipments",
+          "figure": "57% of logistics executives reported shipment delays in the past year tied to document errors",
+          "source": "Deep Current survey, reported by Trans.info",
+          "url": "https://trans.info/en/logistics-paperwork-442390",
+          "year": "2025",
+          "note": "Vendor survey of 162 logistics companies."
+        },
+        {
+          "claim": "Paperwork takes a large part of the day",
+          "figure": "Over 70% of freight professionals spend at least a quarter of the day on manual tasks like emails and document chasing",
+          "source": "Ontegos Cloud survey, reported by SupplyChain247",
+          "url": "https://www.supplychain247.com/article/freight-forwarding-ai-optimism-vs-data-readiness",
+          "year": "2025",
+          "note": "Vendor survey of about 800 professionals."
+        },
+        {
+          "claim": "The filer is legally responsible",
+          "figure": "Whoever files a declaration is responsible for the accuracy of the information and of the supporting documents",
+          "source": "Union Customs Code, Regulation (EU) 952/2013, Article 15(2)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2013/952/oj",
+          "year": "2013, in force",
+          "note": "Applies across the EU."
+        },
+        {
+          "claim": "Spanish fines for inaccurate declarations",
+          "figure": "1 per 1,000 of goods value, €100 minimum, €6,000 maximum; €600 minimum for an entry summary declaration",
+          "source": "Ley 58/2003, General Tax Law, Article 199.7",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+          "year": "In force",
+          "note": "Applies where no customs debt arises. Amounts depend on the case."
+        },
+        {
+          "claim": "Spanish penalties where tax is underpaid",
+          "figure": "50% (minor), 50–100% (serious), 100–150% (very serious) of the shortfall",
+          "source": "Ley 58/2003, General Tax Law, Article 191",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+          "year": "In force",
+          "note": "Depends on seriousness and intent."
+        },
+        {
+          "claim": "Smuggling fines for serious cases",
+          "figure": "100–150%, 150–250% or 250–350% of goods value; €500 minimum",
+          "source": "Ley Orgánica 12/1995, Article 12",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-26836",
+          "year": "In force",
+          "note": "Serious misdeclaration only, not ordinary clerical errors."
+        },
+        {
+          "claim": "Paper still dominates",
+          "figure": "About 11% of bills of lading were issued electronically in 2025",
+          "source": "DCSA",
+          "url": "https://dcsa.org/newsroom/understanding-soft-barriers-to-digital-adoption",
+          "year": "2025",
+          "note": "Container shipping."
+        },
+        {
+          "claim": "Customs AI guidance keeps a human check",
+          "figure": "A full section on the human-in-the-loop approach in customs, covering accountability and compliance",
+          "source": "WCO Smart Customs Project report on AI and machine learning in customs",
+          "url": "https://scp.wcoomd.org/sites/default/files/2025-03/public-version_detailed-report-on-the-adoption-of-ai-and-ml-in-customs.pdf",
+          "year": "2025",
+          "note": "Written by a consultant; not an official WCO position."
         }
       ]
     }

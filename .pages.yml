@@ -28,40 +28,23 @@ content:
           - { name: hurt, label: Where it hurt, type: text }
           - { name: scope, label: What was examined, type: string, list: true }
           - { name: evidence, label: Evidence used, type: string, list: true }
+          - { name: recommendation, label: What I recommended, type: text }
           - { name: before, label: Before (short), type: string }
           - { name: after, label: After (short), type: string }
           - { name: result, label: The result, type: text }
+          - name: context
+            label: Industry evidence (every point needs a source link)
+            type: object
+            list: true
+            fields:
+              - { name: text, label: Finding, type: text }
+              - { name: source, label: Source name and year, type: string }
+              - { name: url, label: Source link, type: string }
           - { name: format, label: Format, type: string }
           - { name: period, label: Period, type: string }
           - { name: limitations, label: Limitations, type: text }
           - { name: disclosure, label: Confidentiality note, type: string }
           - { name: featured, label: Lead the home-page proof band, type: boolean }
-
-  - name: track-record
-    label: Track record (results from your years in operations)
-    type: file
-    path: content/track-record.json
-    format: json
-    fields:
-      - name: items
-        label: Case studies
-        type: object
-        list: true
-        fields:
-          - { name: slug, label: "Web address (lowercase-with-hyphens, never change after publishing)", type: string, required: true }
-          - { name: title, label: Title, type: string, required: true }
-          - { name: sector, label: Sector, type: string }
-          - { name: hook, label: "Hook (one sentence from the real problem)", type: text }
-          - { name: clientStatus, label: Context, type: string }
-          - { name: hurt, label: Where it hurt, type: text }
-          - { name: changed, label: What changed, type: text }
-          - { name: before, label: Before (short), type: string }
-          - { name: after, label: After (short), type: string }
-          - { name: result, label: The result, type: text }
-          - { name: period, label: Measurement period, type: string }
-          - { name: limitations, label: Limitations, type: text }
-          - { name: disclosure, label: Confidentiality note, type: string }
-          - { name: featured, label: Show on home page, type: boolean }
 
   - name: case-studies
     label: Client case studies (real paid clients only, with permission)
@@ -177,6 +160,23 @@ content:
       - { name: heroSub, label: Hero subheading, type: text }
       - { name: heroPrimary, label: Main button text, type: string }
       - { name: heroSecondary, label: Second button text, type: string }
+      - { name: heroSource, label: Source line under the buttons, type: string }
+      - name: argument
+        label: Main argument (enterprise-level control without enterprise spending)
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: intro, label: Intro, type: text }
+          - name: points
+            label: Points
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: evidence, label: Evidence figure, type: text }
+              - { name: source, label: Source, type: string }
+              - { name: url, label: Source link, type: string }
       - { name: problemHeading, label: Problem heading, type: string }
       - { name: problemIntro, label: Problem intro, type: text }
       - name: decisions
@@ -203,15 +203,11 @@ content:
         fields:
           - { name: step, label: Step, type: string }
           - { name: text, label: Description, type: text }
-      - name: experience
-        label: Experience figures (hero and About)
-        type: object
-        list: true
-        fields:
-          - { name: figure, label: Figure, type: string }
-          - { name: label, label: Label, type: string }
       - { name: fitFor, label: Good fit, type: string, list: true }
       - { name: fitNot, label: Not a fit, type: string, list: true }
+      - { name: learnedHeading, label: About page — Where I learned heading, type: string }
+      - { name: learnedText, label: "Where I learned text (blank line between paragraphs)", type: text }
+      - { name: learnedLines, label: Where I learned examples, type: string, list: true }
       - { name: founderHeading, label: Founder heading, type: string }
       - { name: founderText, label: "Founder text (blank line between paragraphs)", type: text }
       - { name: ctaHeading, label: Yellow band heading, type: string }

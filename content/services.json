@@ -4,19 +4,25 @@
       "slug": "opportunity-assessment",
       "name": "Technology & AI Opportunity Assessment",
       "timing": "2–3 weeks, fixed scope",
-      "summary": "Find out which problem is worth solving first, what it will really cost, and whether to buy, defer or avoid.",
+      "summary": "Find out which problem is worth solving first, what it will really cost, and whether you need new software at all.",
       "problem": "You're being pitched software or AI, or you know something is costing you every day, but you can't tell which fix is worth paying for.",
       "deliverables": [
         "Workflow map showing delays, rework, manual handoffs and information gaps",
         "Prioritised list of opportunities scored by business value, feasibility, data readiness, risk and time to result",
         "Inventory of current systems, licences and duplicate spending",
-        "Buy, defer or avoid recommendation",
+        "A clear recommendation: fix the process, use what you already have, build something specific, or buy",
         "Three-year total-cost model: licences, implementation, training, integration and support",
         "Security and data-handling review",
         "Phased roadmap with owners, milestones and success measures",
         "Executive presentation and plain-language decision memo"
       ],
-      "process": ["Discovery call", "On-site or remote workflow walk-through", "Baseline measurement", "Options and cost model", "Decision memo and presentation"],
+      "process": [
+        "Discovery call",
+        "On-site or remote workflow walk-through",
+        "Baseline measurement",
+        "Options and cost model",
+        "Decision memo and presentation"
+      ],
       "pricingNote": "Fixed fee, agreed in writing before work starts.",
       "featured": true
     },
@@ -35,7 +41,13 @@
         "Contract review checklist",
         "Written recommendation comparing at least two options, including keeping the current system"
       ],
-      "process": ["Agree requirements", "Shortlist", "Scripted demos", "Reference and security checks", "Recommendation"],
+      "process": [
+        "Agree requirements",
+        "Shortlist",
+        "Scripted demos",
+        "Reference and security checks",
+        "Recommendation"
+      ],
       "pricingNote": "Fixed fee, agreed in writing before work starts.",
       "featured": true
     },
@@ -53,7 +65,13 @@
         "User testing and handover documentation",
         "Results measured against the baseline, with a scale-or-stop recommendation"
       ],
-      "process": ["Baseline", "Partner and scope set", "Build and test with users", "Train and hand over", "Measure and decide"],
+      "process": [
+        "Baseline",
+        "Partner and scope set",
+        "Build and test with users",
+        "Train and hand over",
+        "Measure and decide"
+      ],
       "pricingNote": "Fixed fee for the pilot, agreed in writing. I'm paid by you, not by the delivery partner.",
       "featured": true
     },
@@ -70,7 +88,11 @@
         "Staff training",
         "Quarterly outcome reviews"
       ],
-      "process": ["Agree scope and boundaries", "Monthly working sessions", "Quarterly outcome review"],
+      "process": [
+        "Agree scope and boundaries",
+        "Monthly working sessions",
+        "Quarterly outcome review"
+      ],
       "pricingNote": "Monthly fee, scope agreed in writing.",
       "featured": true
     }

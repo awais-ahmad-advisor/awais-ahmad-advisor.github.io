@@ -1,8 +1,8 @@
 {
   "heroHeading": "Can your system tell you where your money is leaking?",
-  "heroSub": "Spreadsheets and old software hide stock that doesn't match, payments nobody can trace and work that moves too slowly. A 2024 study found critical errors in 94% of business spreadsheets. I help owners find the leak, choose technology that actually fits, and make sure it pays back.",
+  "heroSub": "Spreadsheets and old software hide stock that doesn't match, payments nobody can trace and work that moves too slowly. A 2024 study found critical errors in 94% of business spreadsheets. I find the real problem first, then structure the change, so you get enterprise-level control without enterprise-level spending.",
   "heroPrimary": "Book a 30-minute discovery call",
-  "heroSecondary": "See what I found",
+  "heroSecondary": "See the assessments",
   "problemHeading": "Every vendor is selling. Nobody is checking for you.",
   "problemIntro": "Software and AI are being sold to businesses from every direction. The vendor wants the sale. The developer wants the build. The owner carries the cost if it doesn't fit. These are the decisions I take responsibility for, on your side of the table.",
   "decisions": [
@@ -84,22 +84,39 @@
   "founderText": "5+ years in operations: a pharmaceutical distributor, a hypermarket opened from zero, and 3+ years in inventory and goods receiving inside one of the largest retail operations in Pakistan. I've seen how receipts, shipments, devices and approvals actually move, and where money and time quietly leak.\n\nI diagnose, specify and oversee. Vetted technical partners build. I'll tell you plainly what I do myself and where a partner does the work.",
   "ctaHeading": "Have a technology decision on the table?",
   "ctaText": "Thirty minutes, no charge. Bring the problem or the vendor proposal. You'll leave knowing the right questions to ask before you sign.",
-  "experience": [
-    {
-      "figure": "5+ years",
-      "label": "in operations"
-    },
-    {
-      "figure": "3+ years",
-      "label": "inside one of the largest retail operations in Pakistan"
-    },
-    {
-      "figure": "3",
-      "label": "operation types: distribution, hypermarket, retail chain"
-    },
-    {
-      "figure": "4",
-      "label": "documented results"
-    }
+  "heroSource": "Source: Frontiers of Computer Science study, 2024",
+  "argument": {
+    "heading": "Enterprise-level control, without enterprise-level spending",
+    "intro": "Most businesses don't have a technology shortage. They have a fit problem: software built for someone else, or tools the team never had time to learn.",
+    "points": [
+      {
+        "title": "You may not need a platform built for the whole industry",
+        "text": "Enterprise systems are built to serve every company in a sector. A smaller business pays for features it never uses, then bends its own workflow to fit the software. If a system built for your problem does the job for far less, why pay for everything else?",
+        "evidence": "Across 615 software products, 80% of features were rarely or never used.",
+        "source": "Pendo Feature Adoption Report (vendor data), 2019",
+        "url": "https://www.pendo.io/resources/the-2019-feature-adoption-report/"
+      },
+      {
+        "title": "You may not need new software at all",
+        "text": "Often the tools are already there. Teams are busy running daily operations, the system feels unfamiliar, and nobody has time to learn it properly. So it sits half-used, and the business feels a digital gap that buying more won't close.",
+        "evidence": "56% of workers say they're so buried in manual tasks they have no time to learn the tools meant to free them. A third of small businesses name user adoption as a major obstacle.",
+        "source": "Docebo research via Fast Company (vendor data); IDC, 2026",
+        "url": "https://www.fastcompany.com/91543359/85-of-workers-cant-connect-ai-training-to-their-job"
+      },
+      {
+        "title": "The fix starts with the problem, not the product",
+        "text": "I find where time and money actually leak, then decide with you: fix the process, use what you have properly, build something specific, or buy. Then I coordinate the people who build it and help your team learn it.",
+        "evidence": "",
+        "source": "",
+        "url": ""
+      }
+    ]
+  },
+  "learnedHeading": "Where I learned",
+  "learnedText": "Before advising on operations, I spent 5+ years inside them: at a pharmaceutical distributor, handling invoices, inventory and orders on my own; at a hypermarket opened from zero, in purchasing and receiving; and for 3+ years in inventory and goods receiving inside one of the largest retail operations in Pakistan.\n\nThat's where I learned to see what owners pay for without noticing:",
+  "learnedLines": [
+    "Receipts nobody could find when a shipment was questioned, until any receipt could be found in under a second.",
+    "Handheld devices dying mid-shift and stopping the work, until a dead device was caught within two minutes.",
+    "Signed approvals scattered across desks and email when audit asked, until any approval could be found in seconds."
   ]
 }

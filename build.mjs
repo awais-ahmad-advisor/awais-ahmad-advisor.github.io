@@ -26,8 +26,7 @@ const photo = () => S.photo ? `<div class="photo"><img src="${L(S.photo)}" alt="
 const svcRows = list => `<div class="rows">${list.map(s => `<a href="${L(`services/${s.slug}/`)}"><div><p class="lbl" style="margin-bottom:4px">${E(s.timing)}</p><h3>${E(s.name)}</h3></div><p>${E(s.summary)}</p><span class="go">Details →</span></a>`).join('')}</div>`;
 const steps = () => `<div class="steps">${H.method.map(m => `<div><h3>${E(m.step)}</h3><p>${E(m.text)}</p></div>`).join('')}</div>`;
 const faq = () => FAQ.map(f => `<details><summary>${E(f.q)}</summary><p>${E(f.a)}</p></details>`).join('');
-const trNote = `<p class="note">Results from 5+ years in operations, including 3+ years inside one of the largest retail operations in Pakistan. Company names, people and data stay confidential.</p>`;
-const xp = () => (H.experience || []).length ? `<div class="xp">${H.experience.map(x => `<div><b>${E(x.figure)}</b><span>${E(x.label)}</span></div>`).join('')}</div>` : '';
+const arg = () => H.argument ? `<section class="band"><div class="wrap"><p class="lbl">The real question</p><h2>${E(H.argument.heading)}</h2><p class="lead">${E(H.argument.intro)}</p><div class="arg">${H.argument.points.map(p => `<div><h3>${E(p.title)}</h3><p>${E(p.text)}</p>${p.evidence ? `<p class="evl"><strong>${E(p.evidence)}</strong><br><a href="${E(p.url)}" target="_blank" rel="noopener">${E(p.source)}</a></p>` : ''}</div>`).join('')}</div><p class="muted" style="margin-top:24px"><a href="${L('evidence/')}">All figures and sources →</a></p></div></section>` : '';
 
 const memo = `<div class="memo" role="img" aria-label="Sample decision memo">
 <div class="hd"><span>Decision memo</span><span>Opportunity assessment</span></div>
@@ -43,7 +42,7 @@ const memo = `<div class="memo" role="img" aria-label="Sample decision memo">
 <p class="fn">Sample for illustration. Not a client record.</p></div>`;
 
 const navItems = () => [
-  ['services/', 'Services'], ['approach/', 'Approach'], ['assessments/', 'Assessments'], ['track-record/', 'Track record'],
+  ['services/', 'Services'], ['approach/', 'Approach'], ['assessments/', 'Assessments'],
   ...(CS.length ? [['case-studies/', 'Case studies']] : []), ['about/', 'About'], ...(IN.length ? [['insights/', 'Insights']] : [])];
 
 function shell({ route, title, desc, body, active, extraHead = '', script = '' }) {
@@ -107,20 +106,21 @@ const page = (route, fn) => pages.push([route, fn]);
 // ---------- Home ----------
 page('', () => {
   const lead = AS.find(a => a.featured) || AS[0];
-  const minis = TR.filter(t => t.featured).slice(0, 3);
+  const minis = AS.filter(a => a !== lead);
   return shell({
     route: '', title: '', active: '',
     extraHead: `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfessionalService', name: S.brand, description: S.seoDescription, ...(S.siteUrl ? { url: site } : {}), ...(S.email ? { email: S.email } : {}), founder: { '@type': 'Person', name: S.brand, jobTitle: S.role, sameAs: [S.linkedin] }, areaServed: 'Worldwide' })}</script>`,
-    body: `<section class="band hero"><div class="wrap herogrid"><div><p class="lbl">${E(S.role)}</p><h1>${E(H.heroHeading)}</h1><p class="lead">${E(H.heroSub)}</p><div class="ctas">${primary()}<a class="btn" href="${L('track-record/')}">${E(H.heroSecondary)}</a></div></div>${photo()}</div><div class="wrap">${xp()}</div></section>
+    body: `<section class="band hero"><div class="wrap herogrid"><div><p class="lbl">${E(S.role)}</p><h1>${E(H.heroHeading)}</h1><p class="lead">${E(H.heroSub)}</p><div class="ctas">${primary()}<a class="btn" href="${L('assessments/')}">${E(H.heroSecondary)}</a></div>${H.heroSource ? `<p class="src"><a href="${L('evidence/')}">${E(H.heroSource)}</a></p>` : ''}</div>${photo()}</div></section>
 <section class="band proofband"><div class="wrap">
 ${lead ? `<div class="lead-proof"><div><p class="lbl">Assessment · ${E(lead.sector)}</p><p class="hook">${E(lead.hook)}</p><p>${E(lead.result)}</p><a href="${L(`assessments/${lead.slug}/`)}">Read the assessment →</a></div><div class="big">${ba(lead.before, lead.after)}</div></div>` : ''}
-${minis.length ? `<p class="lbl" style="margin-top:32px">Track record · 5+ years in operations</p><div class="minis">${minis.map(t => `<a class="mini" href="${L(`track-record/${t.slug}/`)}"><h3>${E(t.title)}</h3>${ba(t.before, t.after)}</a>`).join('')}</div><p class="swipe">Swipe for more →</p><p style="margin:20px 0 0"><a href="${L('track-record/')}">See the full track record →</a></p>` : ''}
+${minis.length ? `<p class="lbl" style="margin-top:32px">More assessments</p><div class="minis">${minis.map(t => `<a class="mini" href="${L(`assessments/${t.slug}/`)}"><h3>${E(t.title)}</h3>${ba(t.before, t.after)}</a>`).join('')}</div>${minis.length > 1 ? '<p class="swipe">Swipe for more →</p>' : ''}<p style="margin:20px 0 0"><a href="${L('assessments/')}">All assessments →</a></p>` : ''}
 </div></section>
 <section class="band"><div class="wrap next">
 <div><h3>What the call is for</h3><p>One problem or one vendor proposal, and a first view of where the risk sits.</p></div>
 <div><h3>How long</h3><p>30 minutes. No charge.</p></div>
 <div><h3>Who it suits</h3><p>Owners and executives who approve the spend, in businesses of roughly 10 to 200 people.</p></div>
 <div>${primary()}</div></div></section>
+${arg()}
 <section class="band alt"><div class="wrap"><p class="lbl">The problem</p><h2>${E(H.problemHeading)}</h2><p>${E(H.problemIntro)}</p>
 <table class="dec"><thead><tr><th>The decision</th><th>The pain</th><th>What you get</th></tr></thead><tbody>${H.decisions.map(d => `<tr><td>${E(d.question)}</td><td>${E(d.pain)}</td><td>${E(d.answer)}</td></tr>`).join('')}</tbody></table>
 <div class="stats">${H.stats.map(t => `<div><b><i>${E(t.figure)}</i></b><p>${E(t.label)}</p><small>${t.url ? `<a href="${E(t.url)}" target="_blank" rel="noopener">${E(t.source)}</a>` : E(t.source)}</small></div>`).join('')}</div></div></section>
@@ -144,27 +144,15 @@ for (const s of SV) page(`services/${s.slug}/`, () => shell({ route: `services/$
 // ---------- Assessments ----------
 page('assessments/', () => shell({ route: 'assessments/', title: 'Assessments', active: 'assessments/', desc: 'Independent technology and digitisation assessments: the decision, the scope examined, the evidence and the limits.',
   body: `<section class="band"><div class="wrap"><p class="lbl">Assessments</p><h1>Independent checks before money is committed</h1><p class="lead muted">Consulting work: the decision on the table, what was examined, the evidence used, and the limits of the finding.</p>
-${AS.map(a => `<article class="story"><div class="top"><div><p class="lbl">${E(a.sector)} · ${E(a.period)}</p><h2><a href="${L(`assessments/${a.slug}/`)}" style="text-decoration:none">${E(a.title)}</a></h2><p class="hook">${E(a.hook)}</p></div><div class="big">${ba(a.before, a.after)}</div></div>
+${AS.map(a => `<article class="story"><div class="top"><div><p class="lbl">${E(a.sector)}${a.period ? ` · ${E(a.period)}` : ''}</p><h2><a href="${L(`assessments/${a.slug}/`)}" style="text-decoration:none">${E(a.title)}</a></h2><p class="hook">${E(a.hook)}</p></div><div class="big">${ba(a.before, a.after)}</div></div>
 <div class="three"><div><h3>The decision on the table</h3><p>${E(a.question)}</p></div><div><h3>What was examined</h3><p>${E(a.scope.join('. '))}.</p></div><div><h3>The result</h3><p>${E(a.result)}</p><a href="${L(`assessments/${a.slug}/`)}">Read the assessment →</a></div></div></article>`).join('')}</div></section>${ctaBand()}` }));
 for (const a of AS) page(`assessments/${a.slug}/`, () => shell({ route: `assessments/${a.slug}/`, title: a.title, desc: a.hook, active: 'assessments/',
   body: `<section class="band"><div class="wrap"><p class="lbl"><a href="${L('assessments/')}">Assessments</a> / ${E(a.sector)}</p><h1>${E(a.title)}</h1><div class="detail"><div>
 <p class="hook" style="font-size:clamp(22px,2.4vw,30px)">${E(a.hook)}</p>${ba(a.before, a.after)}
 <h2>The decision on the table</h2><p>${E(a.question)}</p><h2>Where it hurt</h2>${P(a.hurt)}<h2>What was examined</h2><ul class="ticks">${a.scope.map(x => `<li>${E(x)}</li>`).join('')}</ul>
-<h2>Evidence used</h2><ul>${a.evidence.map(x => `<li>${E(x)}</li>`).join('')}</ul><h2>The result</h2>${P(a.result)}</div>
-<aside><dl><dt>Sector</dt><dd>${E(a.sector)}</dd><dt>Client</dt><dd>${E(a.clientStatus)}</dd><dt>Format</dt><dd>${E(a.format)}</dd><dt>Period</dt><dd>${E(a.period)}</dd><dt>Limits</dt><dd>${E(a.limitations)}</dd><dt>Confidentiality</dt><dd>${E(a.disclosure)}</dd></dl><div class="ctas" style="margin-top:24px"><a class="btn y" href="${L('contact/')}">Book a call</a><a class="btn" href="${L('services/opportunity-assessment/')}">About the assessment service</a></div></aside></div></div></section>${ctaBand()}` }));
-
-// ---------- Track record ----------
-const sectors = [...new Set(TR.map(t => t.sector))];
-page('track-record/', () => shell({ route: 'track-record/', title: 'Track record', active: 'track-record/', desc: 'Operational results from the floor: where it hurt, what changed, the result, and the limits.',
-  body: `<section class="band"><div class="wrap"><p class="lbl">Track record</p><h1>What I found and fixed on the floor</h1>${trNote}
-${sectors.length > 1 ? `<div class="filters" role="group" aria-label="Filter by sector"><button type="button" data-f="" aria-pressed="true">All</button>${sectors.map(s => `<button type="button" data-f="${E(s)}" aria-pressed="false">${E(s)}</button>`).join('')}</div>` : ''}
-${TR.map(t => `<article class="story" data-s="${E(t.sector)}"><div class="top"><div><p class="lbl">${E(t.sector)}</p><h2><a href="${L(`track-record/${t.slug}/`)}" style="text-decoration:none">${E(t.title)}</a></h2><p class="hook">${E(t.hook)}</p></div><div class="big">${ba(t.before, t.after)}</div></div>
-<div class="three"><div><h3>Where it hurt</h3><p>${E(t.hurt)}</p></div><div><h3>What changed</h3><p>${E(t.changed)}</p></div><div><h3>The result</h3><p>${E(t.result)}</p><a href="${L(`track-record/${t.slug}/`)}">Full record →</a></div></div></article>`).join('')}</div></section>${ctaBand()}`,
-  script: sectors.length > 1 ? `<script>{const b=[...document.querySelectorAll('[data-f]')];b.forEach(x=>x.addEventListener('click',()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));for(const s of document.querySelectorAll('.story'))s.hidden=!!x.dataset.f&&s.dataset.s!==x.dataset.f}))}</script>` : '' }));
-for (const t of TR) page(`track-record/${t.slug}/`, () => shell({ route: `track-record/${t.slug}/`, title: t.title, desc: t.hook, active: 'track-record/',
-  body: `<section class="band"><div class="wrap"><p class="lbl"><a href="${L('track-record/')}">Track record</a> / ${E(t.sector)}</p><h1>${E(t.title)}</h1><div class="detail"><div>
-${ba(t.before, t.after)}<h2>Where it hurt</h2>${P(t.hurt)}<h2>What changed</h2>${P(t.changed)}<h2>The result</h2>${P(t.result)}</div>
-<aside><dl><dt>Sector</dt><dd>${E(t.sector)}</dd><dt>Context</dt><dd>${E(t.clientStatus)}</dd><dt>Period</dt><dd>${E(t.period)}</dd><dt>Limits</dt><dd>${E(t.limitations)}</dd><dt>Confidentiality</dt><dd>${E(t.disclosure)}</dd></dl><p style="margin-top:24px"><a class="btn y" href="${L('contact/')}">Book a call about a problem like this</a></p></aside></div></div></section>${ctaBand()}` }));
+<h2>Evidence used</h2><ul>${a.evidence.map(x => `<li>${E(x)}</li>`).join('')}</ul>${a.recommendation ? `<h2>What I recommended</h2>${P(a.recommendation)}` : ''}<h2>The result</h2>${P(a.result)}
+${(a.context || []).length ? `<h2>Why this matters across the industry</h2><ul class="ctx">${a.context.map(c => `<li>${E(c.text)} <a href="${E(c.url)}" target="_blank" rel="noopener">${E(c.source)}</a></li>`).join('')}</ul><p class="muted"><a href="${L('evidence/')}">All figures and sources →</a></p>` : ''}</div>
+<aside><dl><dt>Sector</dt><dd>${E(a.sector)}</dd><dt>Client</dt><dd>${E(a.clientStatus)}</dd><dt>Format</dt><dd>${E(a.format)}</dd>${a.period ? `<dt>Period</dt><dd>${E(a.period)}</dd>` : ''}<dt>Limits</dt><dd>${E(a.limitations)}</dd><dt>Confidentiality</dt><dd>${E(a.disclosure)}</dd></dl><div class="ctas" style="margin-top:24px"><a class="btn y" href="${L('contact/')}">Book a call</a><a class="btn" href="${L('services/opportunity-assessment/')}">About the assessment service</a></div></aside></div></div></section>${ctaBand()}` }));
 
 // ---------- Client case studies (only once real client work exists) ----------
 if (CS.length) {
@@ -176,6 +164,7 @@ if (CS.length) {
 // ---------- Approach ----------
 page('approach/', () => shell({ route: 'approach/', title: 'Approach', active: 'approach/', desc: 'Diagnose, specify, select, oversee. The client-side method, the bridge model and the security review every assessment includes.',
   body: `<section class="band"><div class="wrap"><p class="lbl">Approach</p><h1>On the owner's side of the table</h1><p class="lead">${E(H.problemIntro)}</p>${steps()}</div></section>
+${arg()}
 <section class="band alt"><div class="wrap annot"><div><p class="lbl">Sample deliverable</p><h2>Every assessment ends in a decision memo</h2><p>One page the owner can act on. It names the problem to solve first, checks fit with today's systems and staff, models the three-year cost, flags security gaps, and names who is accountable. Then it makes one recommendation.</p><ul class="ticks"><li>A plain-language decision, not a technical report</li><li>Every finding tied to evidence or a measured baseline</li><li>"Don't buy" and "keep what you have" are valid outcomes</li><li>Limits of the finding stated on the page</li></ul><p style="margin-top:24px">${primary()}</p></div>${memo}</div></section>
 <section class="band"><div class="wrap detail"><div><p class="lbl">The bridge model</p><h2 style="margin-top:0">I diagnose and oversee. Vetted partners build.</h2><p>The person who understands the floor rarely writes the software, and the person who writes the software rarely understands the floor. I sit between them: I work out what the business needs, write it down in plain terms, choose the partner with you, and hold them to it until your people are using it and the result is measured.</p>
 <h2>What every assessment checks on security and data</h2><ul><li>What data the tool receives, where it is stored and for how long</li><li>Whether the vendor trains on your data, and how to switch that off</li><li>Who can access what, and how sign-in is protected</li><li>Where a person must review the output before it is acted on</li><li>How it connects to your current systems</li><li>How you get your data out if you leave</li><li>Vendor stability, support commitments and incident response</li></ul><p class="muted">This is a practical review, not a legal compliance opinion. Privacy and sector rules depend on your country and use.</p></div>
@@ -183,13 +172,14 @@ page('approach/', () => shell({ route: 'approach/', title: 'Approach', active: '
 
 // ---------- About ----------
 page('about/', () => shell({ route: 'about/', title: 'About', active: 'about/', desc: `${S.brand}, ${S.role}. Operations background, client-side scrutiny, delivery through vetted partners.`,
-  body: `<section class="band"><div class="wrap founder">${photo()}<div><p class="lbl">About</p><h1>${E(S.brand)}</h1><p class="lead">${E(S.role)}</p>${P(H.founderText)}</div></div><div class="wrap">${xp()}</div></section>
-<section class="band alt"><div class="wrap"><p class="lbl">Capabilities</p><h2>Four things I bring to a technology decision</h2><div class="steps">
+  body: `<section class="band"><div class="wrap founder">${photo()}<div><p class="lbl">About</p><h1>${E(S.brand)}</h1><p class="lead">${E(S.role)}</p>${P(H.founderText)}</div></div></section>
+${H.learnedHeading ? `<section class="band alt"><div class="wrap prose"><p class="lbl">Background</p><h2>${E(H.learnedHeading)}</h2>${P(H.learnedText)}<ul class="ticks">${H.learnedLines.map(x => `<li>${E(x)}</li>`).join('')}</ul></div></section>` : ''}
+<section class="band"><div class="wrap"><p class="lbl">Capabilities</p><h2>Four things I bring to a technology decision</h2><div class="steps">
 <div><h3>Operations insight</h3><p>Years on the floor in inventory, receiving, distribution and staffing. I see the bottleneck people have learned to live with.</p></div>
 <div><h3>AI-assisted problem-solving</h3><p>I use AI tools to analyse, document and test ideas faster, so diagnosis takes weeks, not months.</p></div>
 <div><h3>Client-side scrutiny</h3><p>Vendor claims checked against your reality: total cost, fit with current systems, security, and whether the purchase is justified at all.</p></div>
 <div><h3>Delivery coordination</h3><p>I bring in qualified technical partners and hold them to scope, acceptance criteria and handover.</p></div></div></div></section>
-<section class="band"><div class="wrap"><p class="lbl">Boundaries</p><h2>What I don't claim</h2><p>I'm not a software engineer and I don't sell software. Where engineering is needed, a technical partner does it, and you'll know who. Every result on this site is reported with its limits.</p>${S.linkedinFollowers ? `<p class="muted">${E(S.linkedinFollowers)} people follow my work on <a href="${E(S.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>.</p>` : ''}</div></section>${ctaBand()}` }));
+<section class="band alt"><div class="wrap"><p class="lbl">Boundaries</p><h2>What I don't claim</h2><p>I'm not a software engineer and I don't sell software. Where engineering is needed, a technical partner does it, and you'll know who. Every result on this site is reported with its limits.</p>${S.linkedinFollowers ? `<p class="muted">${E(S.linkedinFollowers)} people follow my work on <a href="${E(S.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>.</p>` : ''}</div></section>${ctaBand()}` }));
 
 // ---------- Contact ----------
 page('contact/', () => shell({ route: 'contact/', title: 'Contact', active: 'contact/', desc: 'Book a free 30-minute discovery call about one technology decision or vendor proposal.',
@@ -209,7 +199,7 @@ page('privacy/', () => shell({ route: 'privacy/', title: 'Privacy', desc: 'What 
 // ---------- Evidence ----------
 page('evidence/', () => shell({ route: 'evidence/', title: 'Evidence and sources', desc: 'The figures behind the answers on this site, with source, year and limits.',
   body: `<section class="band"><div class="wrap"><p class="lbl">Evidence</p><h1>Evidence and sources</h1><p class="lead">${E(EV.intro)}</p>
-${EV.groups.map(g => `<h2 style="margin-top:48px">${E(g.title)}</h2><div class="scroll"><table class="ev"><thead><tr><th>Finding</th><th>Figure</th><th>Source</th><th>Limits</th></tr></thead><tbody>${g.items.map(i => `<tr><td>${E(i.claim)}</td><td><strong>${E(i.figure)}</strong></td><td><a href="${E(i.url)}" target="_blank" rel="noopener">${E(i.source)}</a>, ${E(i.year)}</td><td class="muted">${E(i.note)}</td></tr>`).join('')}</tbody></table></div>`).join('')}
+${EV.groups.map(g => `<h2 style="margin-top:48px">${E(g.title)}</h2><div class="scroll"><table class="ev"><thead><tr><th>Finding</th><th>Figure</th><th>Source</th><th>Limits</th></tr></thead><tbody>${g.items.map(i => `<tr><td>${E(i.claim)}</td><td><strong>${E(i.figure)}</strong></td><td><a href="${E(i.url)}" target="_blank" rel="noopener">${E(i.source)}</a>${i.year ? `, ${E(i.year)}` : ''}</td><td class="muted">${E(i.note)}</td></tr>`).join('')}</tbody></table></div>`).join('')}
 </div></section>${ctaBand()}` }));
 
 // ---------- Insights ----------
