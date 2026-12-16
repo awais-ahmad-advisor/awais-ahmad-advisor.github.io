@@ -1,8 +1,8 @@
 {
-  "heroHeading": "Before you buy software or AI, know it will fix the problem you actually have.",
-  "heroSub": "I help business owners diagnose operational bottlenecks, choose technology that fits their existing systems and staff, and oversee adoption so the investment produces measurable results.",
+  "heroHeading": "Can your system tell you where your money is leaking?",
+  "heroSub": "Spreadsheets and old software hide stock that doesn't match, payments nobody can trace and work that moves too slowly. A 2024 study found critical errors in 94% of business spreadsheets. I help owners find the leak, choose technology that actually fits, and make sure it pays back.",
   "heroPrimary": "Book a 30-minute discovery call",
-  "heroSecondary": "See the assessments",
+  "heroSecondary": "See what I found",
   "problemHeading": "Every vendor is selling. Nobody is checking for you.",
   "problemIntro": "Software and AI are being sold to businesses from every direction. The vendor wants the sale. The developer wants the build. The owner carries the cost if it doesn't fit. These are the decisions I take responsibility for, on your side of the table.",
   "decisions": [
@@ -81,7 +81,25 @@
     "Anyone who wants a decision already made signed off without scrutiny"
   ],
   "founderHeading": "Learned on the floor, not from a slide deck.",
-  "founderText": "I've worked in three kinds of operation: a pharmaceutical distributor, a hypermarket opened from zero, and a large national retail chain where I spent three years in inventory and goods receiving. I've seen how receipts, shipments, devices and approvals actually move, and where they get stuck.\n\nI diagnose, specify and oversee. Vetted technical partners build. I'll tell you plainly what I do myself and where a partner does the work.",
+  "founderText": "5+ years in operations: a pharmaceutical distributor, a hypermarket opened from zero, and 3+ years in inventory and goods receiving inside one of the largest retail operations in Pakistan. I've seen how receipts, shipments, devices and approvals actually move, and where money and time quietly leak.\n\nI diagnose, specify and oversee. Vetted technical partners build. I'll tell you plainly what I do myself and where a partner does the work.",
   "ctaHeading": "Have a technology decision on the table?",
-  "ctaText": "Thirty minutes, no charge. Bring the problem or the vendor proposal. You'll leave knowing the right questions to ask before you sign."
+  "ctaText": "Thirty minutes, no charge. Bring the problem or the vendor proposal. You'll leave knowing the right questions to ask before you sign.",
+  "experience": [
+    {
+      "figure": "5+ years",
+      "label": "in operations"
+    },
+    {
+      "figure": "3+ years",
+      "label": "inside one of the largest retail operations in Pakistan"
+    },
+    {
+      "figure": "3",
+      "label": "operation types: distribution, hypermarket, retail chain"
+    },
+    {
+      "figure": "4",
+      "label": "documented results"
+    }
+  ]
 }

@@ -128,3 +128,8 @@ footer .base{grid-column:1/-1;border-top:1px solid #3A3934;padding-top:20px;colo
 .ev{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}.ev th{text-align:left;font:13px var(--mono);color:var(--stone);font-weight:400;padding:10px 16px 10px 0;border-bottom:2px solid var(--ink)}
 .ev td{padding:14px 16px 14px 0;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:break-word}.ev td:first-child{font-weight:600;width:24%}
 @media(max-width:760px){.ev thead{display:none}.ev tr{display:grid;padding:14px 0;border-bottom:1px solid var(--rule)}.ev td{border:0;padding:3px 0;width:auto!important}}
+
+/* Experience figures */
+.xp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule);margin-top:clamp(36px,5vw,56px)}
+.xp div{padding:18px 20px 0 0}.xp b{display:block;font:600 clamp(26px,2.6vw,34px)/1.1 var(--serif);margin-bottom:4px}.xp span{color:var(--stone);font-size:15px}
+@media(max-width:860px){.xp{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.xp div{padding:16px 0 0}}

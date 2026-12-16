@@ -38,7 +38,7 @@ content:
           - { name: featured, label: Lead the home-page proof band, type: boolean }
 
   - name: track-record
-    label: Operational track record (employment results)
+    label: Track record (results from your years in operations)
     type: file
     path: content/track-record.json
     format: json
@@ -203,6 +203,13 @@ content:
         fields:
           - { name: step, label: Step, type: string }
           - { name: text, label: Description, type: text }
+      - name: experience
+        label: Experience figures (hero and About)
+        type: object
+        list: true
+        fields:
+          - { name: figure, label: Figure, type: string }
+          - { name: label, label: Label, type: string }
       - { name: fitFor, label: Good fit, type: string, list: true }
       - { name: fitNot, label: Not a fit, type: string, list: true }
       - { name: founderHeading, label: Founder heading, type: string }
