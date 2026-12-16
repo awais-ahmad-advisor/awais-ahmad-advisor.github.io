@@ -83,7 +83,7 @@ ${body}
 <div><a class="mark" href="${L('')}">${E(S.brand)}<b style="color:var(--y)">.</b></a><p style="margin-top:12px">${E(S.role)}</p><p>${E(S.disclosure)}</p></div>
 <div><h4>Pages</h4><ul>${navItems().map(([p, n]) => `<li><a href="${L(p)}">${n}</a></li>`).join('')}<li><a href="${L('contact/')}">Contact</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="${E(S.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></li>${S.email ? `<li><a href="mailto:${E(S.email)}">${E(S.email)}</a></li>` : ''}<li>${E(S.location)}</li><li><a href="${L('evidence/')}">Evidence and sources</a></li><li><a href="${L('disclosure/')}">Disclosure policy</a></li><li><a href="${L('privacy/')}">Privacy</a></li></ul></div>
-<p class="base">© ${new Date().getFullYear()} ${E(S.brand)}. Results are anonymised; company names, people and data are kept confidential.</p>
+<p class="base">© ${new Date().getFullYear()} ${E(S.firm || S.brand)}. Results are anonymised; company names, people and data are kept confidential.</p>
 </div></footer>
 <button type="button" id="to-top" class="to-top" hidden aria-label="Back to top">↑</button>
 <script>{const h=document.querySelector('header'),t=document.getElementById('menu-btn'),n=document.getElementById('site-nav'),bd=document.getElementById('backdrop'),up=document.getElementById('to-top'),hero=document.querySelector('main section');
@@ -109,7 +109,7 @@ page('', () => {
   const minis = AS.filter(a => a !== lead);
   return shell({
     route: '', title: '', active: '',
-    extraHead: `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfessionalService', name: S.brand, description: S.seoDescription, ...(S.siteUrl ? { url: site } : {}), ...(S.email ? { email: S.email } : {}), founder: { '@type': 'Person', name: S.brand, jobTitle: S.role, sameAs: [S.linkedin] }, areaServed: 'Worldwide' })}</script>`,
+    extraHead: `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfessionalService', name: S.firm || S.brand, description: S.seoDescription, ...(S.siteUrl ? { url: site } : {}), ...(S.email ? { email: S.email } : {}), founder: { '@type': 'Person', name: S.brand, jobTitle: S.role, sameAs: [S.linkedin] }, areaServed: 'Worldwide' })}</script>`,
     body: `<section class="band hero"><div class="wrap herogrid"><div><p class="lbl">${E(S.role)}</p><h1>${E(H.heroHeading)}</h1><p class="lead">${E(H.heroSub)}</p><div class="ctas">${primary()}<a class="btn" href="${L('assessments/')}">${E(H.heroSecondary)}</a></div>${H.heroSource ? `<p class="src"><a href="${L('evidence/')}">${E(H.heroSource)}</a></p>` : ''}</div>${photo()}</div></section>
 <section class="band proofband"><div class="wrap">
 ${lead ? `<div class="lead-proof"><div><p class="lbl">Assessment · ${E(lead.sector)}</p><p class="hook">${E(lead.hook)}</p><p>${E(lead.result)}</p><a href="${L(`assessments/${lead.slug}/`)}">Read the assessment →</a></div><div class="big">${ba(lead.before, lead.after)}</div></div>` : ''}
@@ -191,8 +191,8 @@ page('contact/', () => shell({ route: 'contact/', title: 'Contact', active: 'con
 // ---------- Disclosure & privacy ----------
 page('disclosure/', () => shell({ route: 'disclosure/', title: 'Disclosure policy', desc: 'Client-side advice, vendor relationships and referral fees.',
   body: `<section class="band"><div class="wrap prose"><p class="lbl">Policy</p><h1>Disclosure policy</h1><p class="lead">${E(S.disclosure)}</p>
-<h2>How it works in practice</h2><ul><li>This policy is given to every client before an engagement starts.</li><li>Any recommendation memo names each vendor or partner relationship, and any fee or benefit, specifically.</li><li>No referral fee is accepted without the client's informed written agreement first.</li><li>No commission that grows with the size of your purchase, unless it is disclosed and you approve it in writing.</li><li>You authorise the vendor you select, and you're shown the alternatives that were considered.</li><li>Where impartial advice isn't possible, I say so in writing and step back from that decision.</li></ul>
-<h2>Who I work for</h2><p>I act for the client. I'm not an agent of any vendor. Fees are paid by the client.</p></div></section>${ctaBand()}` }));
+<h2>How it works in practice</h2><ul class="ticks">${(S.disclosurePoints || []).map(x => `<li>${E(x)}</li>`).join('')}</ul>
+<h2>Who I work for</h2><p>The business owner. Not the vendor, not the developer. My job is to tell you the reality, so you can decide with the full picture.</p></div></section>${ctaBand()}` }));
 page('privacy/', () => shell({ route: 'privacy/', title: 'Privacy', desc: 'What this website collects.',
   body: `<section class="band"><div class="wrap prose"><p class="lbl">Policy</p><h1>Privacy</h1><p>This website does not use cookies, analytics or tracking, and it has no forms that store your information. Contact happens through LinkedIn or your own email app.</p><p>Fonts load from Google Fonts, which receives your browser's IP address to deliver them. The site's hosting provider may keep standard server logs.</p><p>Anything you share in a conversation or engagement is kept confidential. Case material is published only anonymised and with permission.</p></div></section>` }));
 

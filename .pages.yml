@@ -219,7 +219,8 @@ content:
     path: content/settings.json
     format: json
     fields:
-      - { name: brand, label: Name, type: string }
+      - { name: brand, label: Your name, type: string }
+      - { name: firm, label: Firm name, type: string }
       - { name: role, label: Role line, type: string }
       - { name: siteUrl, label: "Site address, e.g. https://name.github.io/awaisahmad/ (enables search sitemap and link previews)", type: string }
       - { name: email, label: Email, type: string }
@@ -232,4 +233,5 @@ content:
       - { name: photo, label: Portrait photo, type: image }
       - { name: seoTitle, label: Search title, type: string }
       - { name: seoDescription, label: Search description, type: text }
-      - { name: disclosure, label: Independence and referral disclosure, type: text }
+      - { name: disclosure, label: Independence summary (footer and service pages), type: text }
+      - { name: disclosurePoints, label: Disclosure policy points, type: string, list: true }
