@@ -89,7 +89,6 @@ content:
           - { name: problem, label: The problem it solves, type: text }
           - { name: deliverables, label: What the client receives, type: string, list: true }
           - { name: process, label: How it runs (steps), type: string, list: true }
-          - { name: pricingNote, label: Fees note, type: string }
           - { name: featured, label: Show on home page, type: boolean }
 
   - name: insights

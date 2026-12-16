@@ -3,52 +3,50 @@
     {
       "slug": "opportunity-assessment",
       "name": "Technology & AI Opportunity Assessment",
-      "timing": "2–3 weeks, fixed scope",
+      "timing": "2–3 weeks",
       "summary": "Find out which problem is worth solving first, what it will really cost, and whether you need new software at all.",
       "problem": "You're being pitched software or AI, or you know something is costing you every day, but you can't tell which fix is worth paying for.",
       "deliverables": [
-        "Workflow map showing delays, rework, manual handoffs and information gaps",
-        "Prioritised list of opportunities scored by business value, feasibility, data readiness, risk and time to result",
-        "Inventory of current systems, licences and duplicate spending",
+        "A map of how work moves today, showing where it gets delayed, redone or lost",
+        "Your problems ranked by what they cost you and how hard they are to fix",
+        "A list of the systems and software you already pay for, including anything you pay for twice",
         "A clear recommendation: fix the process, use what you already have, build something specific, or buy",
-        "Three-year total-cost model: licences, implementation, training, integration and support",
-        "Security and data-handling review",
-        "Phased roadmap with owners, milestones and success measures",
-        "An executive presentation and a decision memo"
+        "What each option really costs over three years: licences, setup, training and support",
+        "A check on how safe your data is with each option",
+        "A step-by-step plan with owners, dates and how success will be measured",
+        "A short presentation and a one-page decision memo"
       ],
       "process": [
-        "Discovery call",
-        "On-site or remote workflow walk-through",
-        "Baseline measurement",
-        "Options and cost model",
-        "Decision memo and presentation"
+        "First call",
+        "Walk through the work with your team, on site or remote",
+        "Measure where things stand today",
+        "Compare the options and what they really cost",
+        "Present the decision memo"
       ],
-      "pricingNote": "Fixed fee, agreed in writing before work starts.",
       "featured": true
     },
     {
       "slug": "vendor-selection",
       "name": "Vendor Selection & Procurement Support",
-      "timing": "Scoped per purchase",
-      "summary": "Choose the right vendor or partner with a documented, defensible comparison.",
+      "timing": "Depends on the purchase",
+      "summary": "Choose the right vendor or partner, with a written comparison you can stand behind.",
       "problem": "Every vendor says they're the right fit. References are thin, integration costs appear late, and the contract favours them.",
       "deliverables": [
-        "Requirements matrix written in business terms",
-        "Weighted evaluation scorecard",
-        "Demo scripts so vendors show your workflow, not their best case",
-        "Reference-check questions",
-        "Security questionnaire",
-        "Contract review checklist",
-        "Written recommendation comparing at least two options, including keeping the current system"
+        "A list of what the system must do, written in your words",
+        "A scorecard to compare vendors fairly",
+        "Demo instructions, so vendors show your real work, not their best case",
+        "Questions to ask their past customers",
+        "Questions on how they protect your data",
+        "A checklist for the contract before you sign",
+        "A written recommendation comparing at least two options, including keeping what you have"
       ],
       "process": [
-        "Agree requirements",
-        "Shortlist",
-        "Scripted demos",
-        "Reference and security checks",
-        "Recommendation"
+        "Agree what you need",
+        "Shortlist vendors",
+        "Watch them demo your real work",
+        "Check their customers and how they protect data",
+        "Recommend"
       ],
-      "pricingNote": "Fixed fee, agreed in writing before work starts.",
       "featured": true
     },
     {
@@ -56,23 +54,22 @@
       "name": "Adoption Pilot & Implementation Oversight",
       "timing": "6–8 week pilot",
       "summary": "Prove it works on one workflow, with your people, before you scale the spend.",
-      "problem": "Tools get bought and then sit unused. Scope grows, deadlines slip, and nobody can say whether it worked.",
+      "problem": "Tools get bought and then sit unused. The work keeps growing, deadlines slip, and nobody can say whether it worked.",
       "deliverables": [
-        "One workflow piloted end to end",
-        "Baseline measured before the change",
-        "Staff trained and new procedures documented",
-        "Delivery partner held to scope and acceptance criteria",
-        "User testing and handover documentation",
-        "Results measured against the baseline, with a scale-or-stop recommendation"
+        "One workflow changed and tested from start to finish",
+        "Where things stand, measured before the change",
+        "Staff trained and the new way of working written down",
+        "The builder held to exactly what was agreed",
+        "Testing with the people who will use it, and a proper handover",
+        "Results compared with where you started, and a clear call: scale up or stop"
       ],
       "process": [
-        "Baseline",
-        "Partner and scope set",
-        "Build and test with users",
+        "Measure where things stand",
+        "Agree the builder and exactly what they deliver",
+        "Build and test with your team",
         "Train and hand over",
         "Measure and decide"
       ],
-      "pricingNote": "Fixed fee for the pilot, agreed in writing. I'm paid by you, not by the delivery partner.",
       "featured": true
     },
     {
@@ -82,18 +79,17 @@
       "summary": "An advisor on your side for every technology question that comes up after the first project.",
       "problem": "New vendor calls keep coming, and the roadmap drifts once the first project is done.",
       "deliverables": [
-        "Answers on vendor questions and proposals",
-        "Roadmap reviews",
-        "Pilot supervision",
-        "Staff training",
-        "Quarterly outcome reviews"
+        "Answers whenever a vendor or proposal comes in",
+        "Regular reviews of your technology plan",
+        "Oversight of any pilot in progress",
+        "Training for your team",
+        "A results review every three months"
       ],
       "process": [
-        "Agree scope and boundaries",
-        "Monthly working sessions",
-        "Quarterly outcome review"
+        "Agree what's covered",
+        "Regular working sessions",
+        "Results review every three months"
       ],
-      "pricingNote": "Monthly fee, scope agreed in writing.",
       "featured": true
     }
   ]

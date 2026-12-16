@@ -8,33 +8,33 @@
   "decisions": [
     {
       "question": "Which problem should we solve first?",
-      "pain": "Too many symptoms, unclear priorities, failed pilots",
-      "answer": "Workflow diagnosis, prioritisation, baseline measurement"
+      "pain": "Too many problems, unclear priorities, past tools that didn't work",
+      "answer": "A close look at how work flows, your problems ranked, and where things stand today"
     },
     {
-      "question": "Should we buy, build, defer or replace?",
-      "pain": "Vendor pressure, duplicate tools, unclear return",
-      "answer": "Requirements, options analysis, total-cost model"
+      "question": "Should we buy, build, wait or keep what we have?",
+      "pain": "Vendor pressure, tools that overlap, no clear return",
+      "answer": "What you actually need, the real options, and what each costs over time"
     },
     {
       "question": "Which vendor or partner should we choose?",
-      "pain": "Conflicting claims, weak references, hidden integration costs",
-      "answer": "Weighted evaluation, security review, reference checks"
+      "pain": "Every vendor claims to be the best, references are thin, extra costs appear late",
+      "answer": "A fair comparison, a check on data safety, and calls with their past customers"
     },
     {
-      "question": "How will this fit our systems and staff?",
-      "pain": "Manual workarounds, data silos, staff resistance",
-      "answer": "Process redesign, integration planning, adoption support"
+      "question": "How will this work with our systems and staff?",
+      "pain": "Workarounds, information stuck in separate places, staff who resist",
+      "answer": "A better way of working, a plan to connect systems, and help for your team"
     },
     {
       "question": "Who is accountable for delivery?",
-      "pain": "Scope creep, missed milestones, unclear acceptance",
-      "answer": "Implementation oversight, acceptance criteria, quality control"
+      "pain": "The work keeps growing, deadlines slip, nobody agrees what \"done\" means",
+      "answer": "Oversight of the builder, a clear definition of done, and quality checks"
     },
     {
       "question": "Did the investment work?",
-      "pain": "No baseline, anecdotal reporting, unclear payback",
-      "answer": "Outcome measurement, case study, scale-or-stop decision"
+      "pain": "Nothing measured before, only opinions after, unclear payback",
+      "answer": "Results measured against where you started, and a clear call: scale up or stop"
     }
   ],
   "stats": [
