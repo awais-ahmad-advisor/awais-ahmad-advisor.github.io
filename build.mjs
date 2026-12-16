@@ -9,7 +9,7 @@ const PREVIEW = process.argv.includes('--preview');
 const OUT = '_site';
 const read = f => JSON.parse(fs.readFileSync(`content/${f}.json`, 'utf8'));
 const S = read('settings'), H = read('home'), SV = read('services').items, AS = read('assessments').items,
-  TR = read('track-record').items, CS = read('case-studies').items, FAQ = read('faq').items, IN = read('insights').items;
+  TR = read('track-record').items, CS = read('case-studies').items, FAQ = read('faq').items, FQ = read('faq'), EV = read('evidence'), IN = read('insights').items;
 
 const E = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const P = s => String(s || '').split(/\n\s*\n/).map(p => `<p>${E(p)}</p>`).join('');
@@ -82,7 +82,7 @@ ${body}
 <footer><div class="wrap">
 <div><a class="mark" href="${L('')}">${E(S.brand)}<b style="color:var(--y)">.</b></a><p style="margin-top:12px">${E(S.role)}</p><p>${E(S.disclosure)}</p></div>
 <div><h4>Pages</h4><ul>${navItems().map(([p, n]) => `<li><a href="${L(p)}">${n}</a></li>`).join('')}<li><a href="${L('contact/')}">Contact</a></li></ul></div>
-<div><h4>Contact</h4><ul><li><a href="${E(S.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></li>${S.email ? `<li><a href="mailto:${E(S.email)}">${E(S.email)}</a></li>` : ''}<li>${E(S.location)}</li><li><a href="${L('disclosure/')}">Disclosure policy</a></li><li><a href="${L('privacy/')}">Privacy</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="${E(S.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></li>${S.email ? `<li><a href="mailto:${E(S.email)}">${E(S.email)}</a></li>` : ''}<li>${E(S.location)}</li><li><a href="${L('evidence/')}">Evidence and sources</a></li><li><a href="${L('disclosure/')}">Disclosure policy</a></li><li><a href="${L('privacy/')}">Privacy</a></li></ul></div>
 <p class="base">© ${new Date().getFullYear()} ${E(S.brand)}. Results are anonymised; company names, people and data are kept confidential.</p>
 </div></footer>
 <button type="button" id="to-top" class="to-top" hidden aria-label="Back to top">↑</button>
@@ -128,7 +128,7 @@ ${minis.length ? `<p class="lbl" style="margin-top:32px">Operational track recor
 <section class="band"><div class="wrap"><p class="lbl">Fit</p><h2>Who this is for</h2><div class="fit"><div><h3>A good fit</h3><ul>${H.fitFor.map(x => `<li>${E(x)}</li>`).join('')}</ul></div><div class="not"><h3>Not a fit</h3><ul>${H.fitNot.map(x => `<li>${E(x)}</li>`).join('')}</ul></div></div></div></section>
 <section class="band alt"><div class="wrap prose"><p class="lbl">Founder</p><h2>${E(H.founderHeading)}</h2>${P(H.founderText)}<a href="${L('about/')}">More about how I work →</a></div></section>
 ${IN.length ? `<section class="band"><div class="wrap"><p class="lbl">Insights</p><h2>Recent thinking</h2><div class="rows">${IN.slice(0, 3).map(i => `<a href="${L(`insights/${i.slug}/`)}"><div><p class="lbl" style="margin-bottom:4px">${E(i.date)}</p><h3>${E(i.title)}</h3></div><p>${E(i.summary)}</p><span class="go">Read →</span></a>`).join('')}</div></div></section>` : ''}
-<section class="band"><div class="wrap"><p class="lbl">Questions</p><h2>Scope, fees and independence</h2>${faq()}<p style="margin-top:20px"><a href="${L('disclosure/')}">Read the full disclosure policy →</a></p></div></section>
+<section class="band"><div class="wrap"><p class="lbl">Questions</p><h2>${E(FQ.heading)}</h2>${faq()}<p class="muted" style="margin-top:20px">${E(FQ.note)} <a href="${L('evidence/')}">Figures and sources →</a></p><p style="margin-top:20px">${primary()}</p></div></section>
 ${ctaBand()}`
   });
 });
@@ -204,6 +204,12 @@ page('disclosure/', () => shell({ route: 'disclosure/', title: 'Disclosure polic
 <h2>Who I work for</h2><p>I act for the client. I'm not an agent of any vendor. Fees are paid by the client.</p></div></section>${ctaBand()}` }));
 page('privacy/', () => shell({ route: 'privacy/', title: 'Privacy', desc: 'What this website collects.',
   body: `<section class="band"><div class="wrap prose"><p class="lbl">Policy</p><h1>Privacy</h1><p>This website does not use cookies, analytics or tracking, and it has no forms that store your information. Contact happens through LinkedIn or your own email app.</p><p>Fonts load from Google Fonts, which receives your browser's IP address to deliver them. The site's hosting provider may keep standard server logs.</p><p>Anything you share in a conversation or engagement is kept confidential. Case material is published only anonymised and with permission.</p></div></section>` }));
+
+// ---------- Evidence ----------
+page('evidence/', () => shell({ route: 'evidence/', title: 'Evidence and sources', desc: 'The figures behind the answers on this site, with source, year and limits.',
+  body: `<section class="band"><div class="wrap"><p class="lbl">Evidence</p><h1>Evidence and sources</h1><p class="lead">${E(EV.intro)}</p>
+${EV.groups.map(g => `<h2 style="margin-top:48px">${E(g.title)}</h2><div class="scroll"><table class="ev"><thead><tr><th>Finding</th><th>Figure</th><th>Source</th><th>Limits</th></tr></thead><tbody>${g.items.map(i => `<tr><td>${E(i.claim)}</td><td><strong>${E(i.figure)}</strong></td><td><a href="${E(i.url)}" target="_blank" rel="noopener">${E(i.source)}</a>, ${E(i.year)}</td><td class="muted">${E(i.note)}</td></tr>`).join('')}</tbody></table></div>`).join('')}
+</div></section>${ctaBand()}` }));
 
 // ---------- Insights ----------
 if (IN.length) {

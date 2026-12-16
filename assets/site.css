@@ -123,3 +123,8 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(
 footer h4{font:13px var(--mono);color:#B5B3AA;font-weight:400;margin:0 0 10px}footer p{color:#CFCDC5}footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:6px}
 footer .base{grid-column:1/-1;border-top:1px solid #3A3934;padding-top:20px;color:#B5B3AA;font-size:13px}
 @media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* Evidence tables */
+.ev{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}.ev th{text-align:left;font:13px var(--mono);color:var(--stone);font-weight:400;padding:10px 16px 10px 0;border-bottom:2px solid var(--ink)}
+.ev td{padding:14px 16px 14px 0;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:break-word}.ev td:first-child{font-weight:600;width:24%}
+@media(max-width:760px){.ev thead{display:none}.ev tr{display:grid;padding:14px 0;border-bottom:1px solid var(--rule)}.ev td{border:0;padding:3px 0;width:auto!important}}

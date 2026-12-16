@@ -1,10 +1,34 @@
 {
+  "heading": "Questions owners ask before they call",
+  "note": "These are documented patterns across many businesses. Your own numbers still need to be measured.",
   "items": [
-    { "q": "What does an engagement cover?", "a": "Each engagement has a written scope: what you receive, how long it takes and which decision it lets you make. The Opportunity Assessment runs 2–3 weeks. A pilot runs 6–8 weeks on one workflow." },
-    { "q": "How are fees set?", "a": "Assessments, vendor selection and pilots are fixed fees agreed in writing before work starts. The retainer is a monthly fee with agreed boundaries. The first 30-minute call is free." },
-    { "q": "Are you independent of vendors?", "a": "I act for the client, not for any vendor. If I have a relationship with a vendor or technical partner I recommend, I name it, and any fee or benefit, in writing before you decide. You choose the vendor. \"Don't buy\" is always a valid finding." },
-    { "q": "Do you write the software yourself?", "a": "No. I diagnose, specify and oversee. Vetted technical partners build, and I hold them to scope, acceptance criteria and handover. You'll always know who is doing what." },
-    { "q": "What does the free call include?", "a": "A 30-minute conversation about one problem or one proposal, and a first view of where the risk sits. A custom roadmap, vendor shortlist, security review or implementation plan is paid work." },
-    { "q": "How do you handle confidential information?", "a": "Your data, names and figures stay confidential. Any case study is anonymised and published only with your approval." }
+    {
+      "q": "Why should I talk to you before buying the software?",
+      "a": "Because the person selling the tool gets paid when you sign, not when it works. I'm paid by you to check whether it fits your operation, your people and your budget before the money is spent. If the right answer is \"don't buy\", you hear it."
+    },
+    {
+      "q": "We've run on Excel and the same software for years. What's wrong with that?",
+      "a": "It still works, and that's the danger. Manual sheets and old systems hide where money leaks: stock that doesn't match, payments nobody can trace, reports that take days and still don't agree. A 2024 study found critical errors in 94% of the business spreadsheets it examined. You can't fix what your tools can't show you."
+    },
+    {
+      "q": "Our old system makes us depend on one supplier. Is that normal?",
+      "a": "It's common, not normal. If you can't get your own data out, or every small change needs the same supplier, the tool is running your business. Being locked in is one of the top worries businesses report about technology. Checking the exit before you sign is part of every assessment."
+    },
+    {
+      "q": "We already paid for software nobody uses. Why would this be different?",
+      "a": "You're not alone. In one of the largest datasets on business software, only about half of paid licences were actually in use. Tools fail when they're bought before the problem is understood. I start with the problem on the floor, then decide whether any tool is needed at all."
+    },
+    {
+      "q": "Our competitors are using new technology. Are we too late?",
+      "a": "No, but the gap is real and it grows every year you wait. Across OECD countries, 20% of firms with 10 or more staff used AI in 2025, against 52% of firms with 250 or more. Smaller firms that move carefully can close that gap without wasting money."
+    },
+    {
+      "q": "Is AI right for a business like mine?",
+      "a": "Sometimes. Often the first win is fixing how information moves — receipts, stock, approvals — before any AI. 61% of small and mid-sized business leaders say their company has no vision or plan for AI. The plan comes before the purchase."
+    },
+    {
+      "q": "What happens on the first call?",
+      "a": "You tell me where it hurts. In thirty minutes you'll know where your operation is likely losing time or money, and whether technology is the fix. No charge."
+    }
   ]
 }

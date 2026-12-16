@@ -1,0 +1,166 @@
+{
+  "intro": "The figures behind the answers on this site. Each one shows its source, its year and its limits. Vendor research is labelled as vendor research. These are patterns across many businesses, not promises about yours: your own baseline is always measured first.",
+  "groups": [
+    {
+      "title": "The hidden cost of spreadsheets and old systems",
+      "items": [
+        {
+          "claim": "Most business spreadsheets contain critical errors",
+          "figure": "94% of business spreadsheets examined had critical errors",
+          "source": "Frontiers of Computer Science study, reported by Phys.org",
+          "url": "https://phys.org/news/2024-08-business-spreadsheets-critical-errors.html",
+          "year": "2024",
+          "note": "Academic study of spreadsheets used in important business applications."
+        },
+        {
+          "claim": "Field audits found the same pattern earlier",
+          "figure": "Errors in 94% of 88 operational spreadsheets; average cell error rate 5.2%",
+          "source": "Panko field audits, summarised by Rittweger and Langan",
+          "url": "https://arxiv.org/pdf/1009.2775v1.pdf",
+          "year": "1998 (summarised 2010)",
+          "note": "Old research. Shows the risk is structural, not a current prevalence rate."
+        },
+        {
+          "claim": "Spreadsheet errors cause real losses",
+          "figure": "US$24 million lost on contract bids, about 10% of annual profit",
+          "source": "The Globe and Mail (TransAlta case)",
+          "url": "https://www.theglobeandmail.com/report-on-business/human-error-costs-transalta-24-million-on-contract-bids/article18285651/",
+          "year": "2003",
+          "note": "A single historical case, not a general loss rate."
+        },
+        {
+          "claim": "Data breaches are expensive",
+          "figure": "Global average cost US$4.44 million",
+          "source": "IBM Cost of a Data Breach Report",
+          "url": "https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai",
+          "year": "2025",
+          "note": "600 organisations, mostly large. Not a typical small-business loss."
+        },
+        {
+          "claim": "Being locked in to a supplier is a common worry",
+          "figure": "33% of cloud decision-makers name lock-in as a top concern",
+          "source": "Deloitte US Future of Cloud Survey",
+          "url": "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/consulting/2024/us-future-of-cloud-survey-report.pdf",
+          "year": "2024",
+          "note": "Measures concern, not the cost of leaving."
+        },
+        {
+          "claim": "Licence terms can block switching",
+          "figure": "40% of organisations considering a switch said licences could not move",
+          "source": "CCIA Europe / Savanta, reported by The Register",
+          "url": "https://www.theregister.com/off-prem/2024/02/02/restrictive-licensing-keeps-customers-from-switching-cloud/479105",
+          "year": "2024",
+          "note": "1,242 IT decision-makers in five European countries."
+        }
+      ]
+    },
+    {
+      "title": "Money spent on technology that doesn't deliver",
+      "items": [
+        {
+          "claim": "Much paid-for software goes unused",
+          "figure": "Companies used 49% of provisioned licences",
+          "source": "Zylo 2024 SaaS Management Index",
+          "url": "https://zylo.com/news/2024-saas-management-index",
+          "year": "2024",
+          "note": "Vendor data from 30 million licences held by Zylo's customers, mostly large firms."
+        },
+        {
+          "claim": "ERP projects often go over budget",
+          "figure": "32.8% exceeded budget",
+          "source": "Panorama Consulting 2024 ERP Report, summarised by SIX ERP",
+          "url": "https://six.ms/blog/erp-implementation-failures/",
+          "year": "2024",
+          "note": "Consultancy survey of 131 organisations."
+        }
+      ]
+    },
+    {
+      "title": "The adoption gap",
+      "items": [
+        {
+          "claim": "Small firms lag large firms in AI use",
+          "figure": "20% of firms with 10+ staff vs 52% of firms with 250+ staff used AI",
+          "source": "OECD Digital Economy and Society Outlook",
+          "url": "https://www.oecd.org/en/about/news/press-releases/2026/11/oecd-digital-economy-and-society-outlook-2026.html",
+          "year": "2025 data, published 2026",
+          "note": "Survey-based estimates for OECD member countries."
+        },
+        {
+          "claim": "Small-business leaders lack a plan",
+          "figure": "61% of SMB leaders say their company lacks a vision and plan to implement AI",
+          "source": "Microsoft and LinkedIn Work Trend Index",
+          "url": "https://microsoft.com/en-us/microsoft-365/blog/2024/06/05/workers-worldwide-are-embracing-ai-especially-in-small-and-medium-size-businesses",
+          "year": "2024",
+          "note": "Survey of leaders; self-reported."
+        },
+        {
+          "claim": "Individual AI use is rising",
+          "figure": "17.8% of the world's working-age population used generative AI in Q1 2026",
+          "source": "Microsoft Global AI Diffusion Report",
+          "url": "https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026/",
+          "year": "2026",
+          "note": "Measures people, not company deployment."
+        }
+      ]
+    },
+    {
+      "title": "What owners worry about before buying",
+      "items": [
+        {
+          "claim": "Data safety",
+          "figure": "59% of SMBs name data privacy and security as a barrier to AI",
+          "source": "AWS SMB research",
+          "url": "https://aws.amazon.com/smart-business/resources-for-smb/how-smbs-are-driving-growth-with-ai-5-key-aws-insights/",
+          "year": "2025",
+          "note": "Published by a technology vendor."
+        },
+        {
+          "claim": "Skills and time",
+          "figure": "50% of SMBs cite a skills gap or lack of in-house expertise",
+          "source": "AWS SMB research",
+          "url": "https://aws.amazon.com/smart-business/resources-for-smb/how-smbs-are-driving-growth-with-ai-5-key-aws-insights/",
+          "year": "2025",
+          "note": "Published by a technology vendor."
+        },
+        {
+          "claim": "Fit with existing systems",
+          "figure": "38% of North American SMBs cite integration with existing systems as a barrier",
+          "source": "Pax8 / Channelnomics",
+          "url": "https://apnews.com/press-release/globenewswire-mobile/artificial-intelligence-680e23f80ffe8a5beef258817603e430",
+          "year": "2024",
+          "note": "North America only."
+        },
+        {
+          "claim": "Whether it pays back",
+          "figure": "24% cite unknown return on investment as a barrier to AI",
+          "source": "GTIA",
+          "url": "https://gtia.org/blog/whats-up-with-your-customers-5-smb-tech-buying-trends",
+          "year": "2025",
+          "note": "Industry association survey."
+        }
+      ]
+    },
+    {
+      "title": "Pakistan",
+      "items": [
+        {
+          "claim": "Most Pakistani SMEs are not yet digital",
+          "figure": "About 23% of SMEs use digital technologies",
+          "source": "SMEDA SME Observer, citing Pakistan Bureau of Statistics",
+          "url": "https://smeda.org/phocadownload/Publicatoins/SME%20Observer%20Jan_June%202025.pdf",
+          "year": "2025",
+          "note": "National estimate; what counts as a digital technology matters."
+        },
+        {
+          "claim": "ERP use is rare among Pakistani SMEs",
+          "figure": "12% ERP adoption in a sample of 910 SMEs",
+          "source": "CMSR Journal",
+          "url": "https://cmsrjournal.com/index.php/Journal/article/view/832/617",
+          "year": "2026",
+          "note": "Single academic study across three provinces. Not comparable with the 23% figure above."
+        }
+      ]
+    }
+  ]
+}
