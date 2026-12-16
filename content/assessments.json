@@ -56,7 +56,7 @@
       "hook": "One city paid $620,000 before delivery and got nothing. This project was about to proceed without an independent check.",
       "clientStatus": "Commissioned through an international consultant working with public-sector partners. Client details confidential.",
       "question": "Is the proposed deployment model ready to proceed, and which documented failures from other countries must not be repeated?",
-      "hurt": "A government digitisation project was about to proceed without an independent check. Similar projects in other countries had failed — one city paid $620,000 before delivery and got nothing.",
+      "hurt": "A government digitisation project was about to proceed without an independent check. Similar projects in other countries had failed. One city paid $620,000 before delivery and got nothing.",
       "scope": [
         "The proposed deployment model, reviewed against its use in another country",
         "What failed in other countries, and why",

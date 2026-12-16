@@ -136,7 +136,7 @@ footer .base{grid-column:1/-1;border-top:1px solid #3A3934;padding-top:20px;colo
 
 /* Argument block, sources */
 .arg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:32px}
-.arg>div{border-top:3px solid var(--ink);padding-top:20px}.arg>div:last-child{border-top-color:var(--y)}.arg h3{margin-bottom:10px}
+.arg>div{border-top:3px solid var(--ink);padding-top:20px}.arg>div:first-child{border-top-color:var(--y)}.arg h3{margin-bottom:10px}
 .evl{font-size:15px;border-left:4px solid var(--y);padding:10px 14px;background:var(--alt);margin-top:16px}.evl a{font-size:13px;color:var(--stone)}
 .src{font-size:13px;margin:14px 0 0}.src a{color:var(--stone)}
 .ctx li{margin-bottom:12px}.ctx a{font-size:13px;color:var(--stone);white-space:normal}

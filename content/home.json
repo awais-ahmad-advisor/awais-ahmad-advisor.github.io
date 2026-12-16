@@ -54,19 +54,19 @@
   "method": [
     {
       "step": "Diagnose",
-      "text": "Walk the workflow. Find where time, money and accuracy are lost. Measure the baseline before anything is bought."
+      "text": "Examine how the work really flows, step by step. Find where time, money and accuracy are being lost. Measure where things stand today, before anything is bought."
     },
     {
       "step": "Specify",
-      "text": "Write down what the business actually needs, in plain language, including what must work with today's systems and staff."
+      "text": "Write down exactly what the business needs. What has to change, and what must keep working with your current systems and people."
     },
     {
       "step": "Select",
-      "text": "Compare at least two real options, including keeping what you have. Score them on fit, three-year cost, security and support."
+      "text": "Compare at least two real options, including keeping what you have. Check how well each one matches your work, what it costs over three years, how safe your data is, and what support you get."
     },
     {
       "step": "Oversee",
-      "text": "Hold the delivery partner to scope and acceptance criteria. Train the people who will use it. Measure against the baseline."
+      "text": "Make sure the builder delivers exactly what was agreed. Train the people who will use it. Measure the result against where you started."
     }
   ],
   "fitFor": [
@@ -87,8 +87,15 @@
   "heroSource": "Source: Frontiers of Computer Science study, 2024",
   "argument": {
     "heading": "Enterprise-level control, without enterprise-level spending",
-    "intro": "Most businesses don't have a technology shortage. They have a fit problem: software built for someone else, or tools the team never had time to learn.",
+    "intro": "Most businesses don't need more software. The software they have doesn't match how they actually work, or the team never got the time to learn it.",
     "points": [
+      {
+        "title": "The fix starts with the problem, not the product",
+        "text": "I find where time and money actually leak, then decide with you: fix the process, use what you have properly, build something specific, or buy. Then I coordinate the people who build it and help your team learn it.",
+        "evidence": "",
+        "source": "",
+        "url": ""
+      },
       {
         "title": "You may not need a platform built for the whole industry",
         "text": "Enterprise systems are built to serve every company in a sector. A smaller business pays for features it never uses, then bends its own workflow to fit the software. If a system built for your problem does the job for far less, why pay for everything else?",
@@ -102,13 +109,6 @@
         "evidence": "56% of workers say they're so buried in manual tasks they have no time to learn the tools meant to free them. A third of small businesses name user adoption as a major obstacle.",
         "source": "Docebo research via Fast Company (vendor data); IDC, 2026",
         "url": "https://www.fastcompany.com/91543359/85-of-workers-cant-connect-ai-training-to-their-job"
-      },
-      {
-        "title": "The fix starts with the problem, not the product",
-        "text": "I find where time and money actually leak, then decide with you: fix the process, use what you have properly, build something specific, or buy. Then I coordinate the people who build it and help your team learn it.",
-        "evidence": "",
-        "source": "",
-        "url": ""
       }
     ]
   },
