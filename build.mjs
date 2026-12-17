@@ -31,6 +31,8 @@ const steps = () => `<div class="steps">${H.method.map(m => `<div><h3>${E(m.step
 const faq = () => FAQ.map(f => `<details><summary>${E(f.q)}</summary><p>${E(f.a)}</p></details>`).join('');
 const arg = () => H.argument ? `<section class="band"><div class="wrap"><p class="lbl">The real question</p><h2>${E(H.argument.heading)}</h2><p class="lead">${E(H.argument.intro)}</p><div class="arg">${H.argument.points.map(p => `<div><h3>${E(p.title)}</h3><p>${E(p.text)}</p>${p.evidence ? `<p class="evl"><strong>${E(p.evidence)}</strong><br><a href="${E(p.url)}" target="_blank" rel="noopener">${E(p.source)}</a></p>` : ''}</div>`).join('')}</div><p class="muted" style="margin-top:24px"><a href="${L('evidence/')}">All figures and sources →</a></p></div></section>` : '';
 
+const aiCheck = () => H.aiCheck ? `<section class="band alt"><div class="wrap"><p class="lbl">${E(H.aiCheck.label)}</p><h2>${E(H.aiCheck.heading)}</h2><p class="lead">${E(H.aiCheck.intro)}</p><div class="arg">${H.aiCheck.points.map(p => `<div><h3>${E(p.title)}</h3><p>${E(p.text)}</p>${p.evidence ? `<p class="evl"><strong>${E(p.evidence)}</strong><br><a href="${E(p.url)}" target="_blank" rel="noopener">${E(p.source)}</a></p>` : ''}</div>`).join('')}</div>${H.aiCheck.close ? `<p class="herodiff" style="margin-top:28px">${E(H.aiCheck.close)}</p>` : ''}<div class="ctas">${primary()}</div></div></section>` : '';
+
 const memo = `<div class="memo" role="img" aria-label="Sample decision memo">
 <div class="hd"><span>Decision memo</span><span>Opportunity assessment</span></div>
 <h3>Proposal under review: new software for one workflow</h3>
@@ -125,6 +127,7 @@ ${minis.length ? `<p class="lbl" style="margin-top:32px">More assessments</p><di
 <div><h3>Who it suits</h3><p>Owners and executives who approve the spend, in businesses of roughly 10 to 200 people.</p></div>
 <div>${primary()}</div></div></section>
 ${arg()}
+${aiCheck()}
 <section class="band alt"><div class="wrap"><p class="lbl">The problem</p><h2>${E(H.problemHeading)}</h2><p>${E(H.problemIntro)}</p>
 <table class="dec"><thead><tr><th>The decision</th><th>The pain</th><th>What you get</th></tr></thead><tbody>${H.decisions.map(d => `<tr><td>${E(d.question)}</td><td>${E(d.pain)}</td><td>${E(d.answer)}</td></tr>`).join('')}</tbody></table>
 <div class="stats">${H.stats.map(t => `<div><b><i>${E(t.figure)}</i></b><p>${E(t.label)}</p><small>${t.url ? `<a href="${E(t.url)}" target="_blank" rel="noopener">${E(t.source)}</a>` : E(t.source)}</small></div>`).join('')}</div></div></section>

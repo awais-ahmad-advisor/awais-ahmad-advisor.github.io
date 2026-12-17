@@ -127,5 +127,34 @@
   "callNote": "No charge. No sales pitch.",
   "heroProof": "Recent work: document checks for a freight forwarder in Spain, and an e-government assessment in Morocco.",
   "heroWho": "On the owner's side of the table.",
-  "heroDiff": "Most businesses don't need more software. The fix starts with the problem, not the product. Clients are the only ones who pay me."
+  "heroDiff": "Most businesses don't need more software. The fix starts with the problem, not the product. Clients are the only ones who pay me.",
+  "aiCheck": {
+    "label": "Read this first",
+    "heading": "Before you buy anything called AI",
+    "intro": "Many businesses are paying for AI that looks new but leaves the same problems in place. Three things to check first.",
+    "points": [
+      {
+        "title": "Many “AI agents” are old tools with a new label",
+        "text": "Chatbots and simple automation are being rebranded as AI agents. Ask what the product actually does in your workflow, not what it is called.",
+        "evidence": "Gartner estimates only about 130 of the thousands of agentic AI vendors are real, and expects over 40% of agentic AI projects to be cancelled by the end of 2027.",
+        "source": "Gartner, June 2025",
+        "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+      },
+      {
+        "title": "Software built quickly with AI can hide security holes",
+        "text": "It can run well on day one and still leave your data open. Someone has to check how it was built before it touches your stock, payments or customers.",
+        "evidence": "In tests, roughly 44% of AI code generation tasks introduced a risky security vulnerability.",
+        "source": "Veracode, 2026 GenAI Code Security Report",
+        "url": "https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk"
+      },
+      {
+        "title": "One attack on one provider can stop your deliveries",
+        "text": "Every new tool and every outside provider is another way in. A cheap system can become the most expensive decision you make.",
+        "evidence": "In July 2026 a cyber attack on a global logistics provider disrupted eight warehouses, and goods stored there could not be shipped.",
+        "source": "Security Affairs, August 2026",
+        "url": "https://securityaffairs.com/?p=197086"
+      }
+    ],
+    "close": "Before you spend, get advice from someone who has worked inside operations and researched these tools, so your money is not wasted."
+  }
 }

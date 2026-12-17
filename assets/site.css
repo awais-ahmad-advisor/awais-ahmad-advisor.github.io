@@ -151,3 +151,4 @@ footer .base{grid-column:1/-1;border-top:1px solid #3A3934;padding-top:20px;colo
 .proofline{font-size:15px;margin:16px 0 0;max-width:60ch}.proofline a{text-decoration-color:var(--y)}
 
 .herodiff{font-weight:600;font-size:1.15rem;line-height:1.5;border-left:4px solid var(--y);padding-left:14px;margin:18px 0 16px;max-width:60ch}
+.alt+.alt{border-top:1px solid var(--rule)}

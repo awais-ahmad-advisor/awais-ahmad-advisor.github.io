@@ -158,6 +158,24 @@ content:
       - { name: heroWho, label: Line after your role (top label), type: string }
       - { name: heroHeading, label: Hero headline, type: text }
       - { name: heroDiff, label: What makes you different (under headline), type: text }
+      - name: aiCheck
+        label: Before you buy anything called AI
+        type: object
+        fields:
+          - { name: label, label: Small label, type: string }
+          - { name: heading, label: Heading, type: string }
+          - { name: intro, label: Intro, type: text }
+          - name: points
+            label: Points
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: evidence, label: Evidence, type: text }
+              - { name: source, label: Source name, type: string }
+              - { name: url, label: Source link, type: string }
+          - { name: close, label: Closing line, type: text }
       - { name: heroSub, label: Hero subheading, type: text }
       - { name: heroPrimary, label: Main button text, type: string }
       - { name: heroSecondary, label: Second button text, type: string }
