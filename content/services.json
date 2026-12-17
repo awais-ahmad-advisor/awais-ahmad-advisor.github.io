@@ -61,7 +61,8 @@
         "Staff trained and the new way of working written down",
         "The builder held to exactly what was agreed",
         "Testing with the people who will use it, and a proper handover",
-        "Results compared with where you started, and a clear call: scale up or stop"
+        "Results compared with where you started, and a clear call: scale up or stop",
+        "A written split of who is responsible for what: the technical partner owns engineering quality, security testing, fixes and maintenance; I hold them to what was agreed"
       ],
       "process": [
         "Measure where things stand",
@@ -79,7 +80,7 @@
       "summary": "An advisor on your side for every technology question that comes up after the first project.",
       "problem": "New vendor calls keep coming, and the plan drifts once the first project is done.",
       "deliverables": [
-        "Answers whenever a vendor or proposal comes in",
+        "Answers on new vendors and proposals, within an agreed response time and number of sessions each month",
         "Regular reviews of your technology plan",
         "Oversight of any pilot in progress",
         "Training for your team",
