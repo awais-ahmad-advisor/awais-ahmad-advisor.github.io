@@ -55,22 +55,22 @@
       "sector": "Public sector",
       "hook": "In another country, one city paid $620,000 before delivery and got nothing. This project was about to proceed without an independent check.",
       "clientStatus": "Commissioned through an international consultant working with public-sector partners. Client details confidential.",
-      "question": "Is the proposed deployment model ready to proceed, and which documented failures from other countries must not be repeated?",
+      "question": "Is the proposed rollout plan ready to go ahead, and which documented failures from other countries must not be repeated?",
       "hurt": "A government digitisation project was about to proceed without an independent check. Similar projects in other countries had failed. In one of them, a city paid $620,000 before delivery and got nothing.",
       "scope": [
-        "The proposed deployment model, reviewed against its use in another country",
+        "The proposed rollout plan, checked against how it worked in another country",
         "What failed in other countries, and why",
         "The country's existing digital platforms, and the gaps between them",
-        "Alignment with national digital strategy and procurement law"
+        "Fit with the national digital strategy and public purchasing law"
       ],
       "evidence": [
         "World Bank findings",
         "National audit data",
-        "Documented outcomes of other deployments"
+        "Documented results of similar projects elsewhere"
       ],
-      "before": "No independent check before committing",
+      "before": "No independent check before spending",
       "after": "Evidence-based assessment in hand",
-      "result": "The client received an evidence-based assessment before committing resources, to avoid repeating documented failures from other deployments.",
+      "result": "The client received an evidence-based assessment before spending money, so the failures of similar projects elsewhere would not be repeated.",
       "format": "10-page strategic assessment",
       "period": "September 2026",
       "limitations": "This was an assessment. The decision and any later results belong to the client.",

@@ -18,7 +18,7 @@
           "source": "Panko field audits, summarised by Rittweger and Langan",
           "url": "https://arxiv.org/pdf/1009.2775v1.pdf",
           "year": "1998 (summarised 2010)",
-          "note": "Old research. Shows the risk is structural, not a current prevalence rate."
+          "note": "Old research. Shows the risk is built in, not how common it is today."
         },
         {
           "claim": "Spreadsheet errors cause real losses",
@@ -96,11 +96,11 @@
         },
         {
           "claim": "Adoption is a top obstacle for small businesses",
-          "figure": "A third of SMBs flag user adoption as a major obstacle",
+          "figure": "A third of small businesses say getting staff to use new tools is a major obstacle",
           "source": "IDC",
           "url": "https://www.idc.com/resource-center/blog/from-wait-and-see-to-all-in-how-smbs-are-rewriting-their-ai-story/",
           "year": "2026",
-          "note": "Global SMB survey."
+          "note": "Global survey of small businesses."
         }
       ]
     },
@@ -117,7 +117,7 @@
         },
         {
           "claim": "Small-business leaders lack a plan",
-          "figure": "61% of SMB leaders say their company lacks a vision and plan to implement AI",
+          "figure": "61% of small-business leaders say their company lacks a vision and plan to implement AI",
           "source": "Microsoft and LinkedIn Work Trend Index",
           "url": "https://microsoft.com/en-us/microsoft-365/blog/2024/06/05/workers-worldwide-are-embracing-ai-especially-in-small-and-medium-size-businesses",
           "year": "2024",
@@ -129,7 +129,7 @@
           "source": "Microsoft Global AI Diffusion Report",
           "url": "https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026/",
           "year": "2026",
-          "note": "Measures people, not company deployment."
+          "note": "Measures people, not companies."
         }
       ]
     },
@@ -138,7 +138,7 @@
       "items": [
         {
           "claim": "Data safety",
-          "figure": "59% of SMBs name data privacy and security as a barrier to AI",
+          "figure": "59% of small businesses name data privacy and security as a barrier to AI",
           "source": "AWS SMB research",
           "url": "https://aws.amazon.com/smart-business/resources-for-smb/how-smbs-are-driving-growth-with-ai-5-key-aws-insights/",
           "year": "2025",
@@ -146,7 +146,7 @@
         },
         {
           "claim": "Skills and time",
-          "figure": "50% of SMBs cite a skills gap or lack of in-house expertise",
+          "figure": "50% of small businesses cite a skills gap or lack of in-house expertise",
           "source": "AWS SMB research",
           "url": "https://aws.amazon.com/smart-business/resources-for-smb/how-smbs-are-driving-growth-with-ai-5-key-aws-insights/",
           "year": "2025",
@@ -154,7 +154,7 @@
         },
         {
           "claim": "Fit with existing systems",
-          "figure": "38% of North American SMBs cite integration with existing systems as a barrier",
+          "figure": "38% of North American small businesses cite integration with existing systems as a barrier",
           "source": "Pax8 / Channelnomics",
           "url": "https://apnews.com/press-release/globenewswire-mobile/artificial-intelligence-680e23f80ffe8a5beef258817603e430",
           "year": "2024",
@@ -260,7 +260,7 @@
         },
         {
           "claim": "Customs AI guidance keeps a human check",
-          "figure": "A full section on the human-in-the-loop approach in customs, covering accountability and compliance",
+          "figure": "A full section on keeping a person in charge of AI decisions in customs, and who is accountable",
           "source": "WCO Smart Customs Project report on AI and machine learning in customs",
           "url": "https://scp.wcoomd.org/sites/default/files/2025-03/public-version_detailed-report-on-the-adoption-of-ai-and-ml-in-customs.pdf",
           "year": "2025",
