@@ -83,7 +83,7 @@
   "founderHeading": "Learned on the floor, not from a slide deck.",
   "founderText": "5+ years in operations: a pharmaceutical distributor, a hypermarket opened from zero, and 3+ years in inventory and goods receiving inside one of the largest retail operations in Pakistan. I've seen how receipts, shipments, devices and approvals actually move, and where money and time quietly leak.\n\nI diagnose, specify and oversee. Vetted technical partners build. I'll tell you plainly what I do myself and where a partner does the work.",
   "ctaHeading": "Have a technology decision on the table?",
-  "ctaText": "Thirty minutes, no charge. Bring the problem or the vendor proposal. You'll leave knowing the right questions to ask before you sign.",
+  "ctaText": "Most owners buy first and ask questions later. You're checking before you spend. That's rare. Bring the problem or the vendor proposal to a 30-minute call, no charge.",
   "heroSource": "Source: OECD Digital Economy and Society Outlook, November 2026",
   "argument": {
     "heading": "Enterprise-level control, without enterprise-level spending",
@@ -120,11 +120,12 @@
     "Signed approvals scattered across desks and email when audit asked, until any approval could be found in seconds."
   ],
   "callPoints": [
-    "Where your operation is losing time or money",
-    "What it costs you if nothing changes",
-    "Whether technology is the fix, or not"
+    "Listen: your problem, in your own words",
+    "Cost: what it costs you if nothing changes",
+    "Fit: whether technology is the fix, and whether I'm the right person",
+    "Decide: a clear next step, or an honest answer that it isn't worth it"
   ],
-  "callNote": "No charge. No sales pitch.",
+  "callNote": "No charge. No sales pitch. The call finds the problem. The assessment solves it.",
   "heroProof": "Recent work: document checks for a freight forwarder in Spain, and an e-government assessment in Morocco.",
   "heroWho": "On the owner's side of the table.",
   "heroDiff": "Most businesses don't need more software. The fix starts with the problem, not the product. Clients are the only ones who pay me.",
@@ -156,5 +157,20 @@
       }
     ],
     "close": "Before you spend, get advice from someone who has worked inside operations and researched these tools, so your money is not wasted."
+  },
+  "scene": {
+    "label": "Picture this",
+    "heading": "A normal week, once the leaks are found",
+    "scenes": [
+      {
+        "title": "Retail and distribution",
+        "text": "It's Monday morning. You open one screen with your tea. Last week's stock matches what's on the shelf. Every payment has a name next to it. Nobody is calling you about a missing delivery. You close the laptop at 9:15 and walk the floor because you want to, not because something is on fire."
+      },
+      {
+        "title": "Freight and logistics",
+        "text": "It's 6 pm on a Friday. The last shipment's documents were checked hours ago. Nothing is sitting at customs with a wrong number on it. Your team goes home on time, and you don't spend the weekend wondering which file comes back with a fine."
+      }
+    ],
+    "note": "This is what the work aims for. Results are measured, never promised."
   }
 }

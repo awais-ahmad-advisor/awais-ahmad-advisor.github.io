@@ -33,6 +33,8 @@ const arg = () => H.argument ? `<section class="band"><div class="wrap"><p class
 
 const aiCheck = () => H.aiCheck ? `<section class="band alt"><div class="wrap"><p class="lbl">${E(H.aiCheck.label)}</p><h2>${E(H.aiCheck.heading)}</h2><p class="lead">${E(H.aiCheck.intro)}</p><div class="arg">${H.aiCheck.points.map(p => `<div><h3>${E(p.title)}</h3><p>${E(p.text)}</p>${p.evidence ? `<p class="evl"><strong>${E(p.evidence)}</strong><br><a href="${E(p.url)}" target="_blank" rel="noopener">${E(p.source)}</a></p>` : ''}</div>`).join('')}</div>${H.aiCheck.close ? `<p class="herodiff" style="margin-top:28px">${E(H.aiCheck.close)}</p>` : ''}<div class="ctas">${primary()}</div></div></section>` : '';
 
+const scene = () => H.scene ? `<section class="band"><div class="wrap"><p class="lbl">${E(H.scene.label)}</p><h2>${E(H.scene.heading)}</h2><div class="arg">${H.scene.scenes.map(s => `<div><h3>${E(s.title)}</h3><p class="lead" style="font-size:1.12rem">${E(s.text)}</p></div>`).join('')}</div>${H.scene.note ? `<p class="muted" style="margin-top:20px">${E(H.scene.note)}</p>` : ''}</div></section>` : '';
+
 const memo = `<div class="memo" role="img" aria-label="Sample decision memo">
 <div class="hd"><span>Decision memo</span><span>Opportunity assessment</span></div>
 <h3>Proposal under review: new software for one workflow</h3>
@@ -137,6 +139,7 @@ ${aiCheck()}
 <section class="band alt"><div class="wrap prose"><p class="lbl">Founder</p><h2>${E(H.founderHeading)}</h2>${P(H.founderText)}<a href="${L('about/')}">More about how I work →</a></div></section>
 ${IN.length ? `<section class="band"><div class="wrap"><p class="lbl">Insights</p><h2>Recent thinking</h2><div class="rows">${IN.slice(0, 3).map(i => `<a href="${L(`insights/${i.slug}/`)}"><div><p class="lbl" style="margin-bottom:4px">${E(i.date)}</p><h3>${E(i.title)}</h3></div><p>${E(i.summary)}</p><span class="go">Read →</span></a>`).join('')}</div></div></section>` : ''}
 <section class="band"><div class="wrap"><p class="lbl">Questions</p><h2>${E(FQ.heading)}</h2>${faq()}<p class="muted" style="margin-top:20px">${E(FQ.note)} <a href="${L('evidence/')}">Figures and sources →</a></p><p style="margin-top:20px">${primary()}</p></div></section>
+${scene()}
 ${ctaBand()}`
   });
 });
