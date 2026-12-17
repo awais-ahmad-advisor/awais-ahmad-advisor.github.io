@@ -59,10 +59,10 @@
         "One workflow changed and tested from start to finish",
         "Where things stand, measured before the change",
         "Staff trained and the new way of working written down",
-        "The builder held to exactly what was agreed",
+        "The builder's work checked against exactly what was agreed",
         "Testing with the people who will use it, and a proper handover",
         "Results compared with where you started, and a clear call: scale up or stop",
-        "A written split of who is responsible for what: the technical partner owns engineering quality, security testing, fixes and maintenance; I hold them to what was agreed"
+        "A written split of who is responsible for what: the firm you hire owns the software, its security, fixes, hosting and maintenance. I write what must be built, check the work against it and report to you"
       ],
       "process": [
         "Measure where things stand",

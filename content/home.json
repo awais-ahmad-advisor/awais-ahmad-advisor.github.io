@@ -1,6 +1,6 @@
 {
   "heroHeading": "Can your system tell you where your money is leaking?",
-  "heroSub": "In 2025, 52% of large companies used AI, against 20% of businesses overall. The OECD expects that gap to last unless smaller firms get the right support. I find the real problem first, then structure the change, so you get enterprise-level control without enterprise-level spending.",
+  "heroSub": "Across OECD countries in 2025, 52% of firms with 250 or more staff used AI, against 20% of firms with 10 or more. The OECD expects that gap to last unless smaller firms get the right support. I find the real problem first, then structure the change, so you get enterprise-level control without enterprise-level spending.",
   "heroPrimary": "Book my free 30-minute call",
   "heroSecondary": "See the assessments",
   "problemHeading": "Every vendor is selling. Nobody is checking for you.",
@@ -29,7 +29,7 @@
     {
       "question": "Who is accountable for delivery?",
       "pain": "The work keeps growing, deadlines slip, nobody agrees what \"done\" means",
-      "answer": "Oversight of the builder, a clear definition of done, and quality checks"
+      "answer": "A clear definition of done, and the builder's work checked against it"
     },
     {
       "question": "Did the investment work?",
@@ -60,7 +60,7 @@
     },
     {
       "step": "Oversee",
-      "text": "Make sure the builder delivers exactly what was agreed. Train the people who will use it. Measure the result against where you started."
+      "text": "Check the builder's work against exactly what was agreed. Train the people who will use it. Measure the result against where you started."
     }
   ],
   "fitFor": [
@@ -75,7 +75,7 @@
     "Anyone who wants a decision already made signed off without scrutiny"
   ],
   "founderHeading": "Learned on the floor, not from a slide deck.",
-  "founderText": "5+ years in operations: a pharmaceutical distributor, a hypermarket opened from zero, and 3+ years in inventory and goods receiving inside one of the largest retail operations in Pakistan. I've seen how receipts, shipments, devices and approvals actually move, and where money and time quietly leak.\n\nI diagnose, specify and oversee. Vetted technical partners build. I'll tell you exactly what I do myself and where a partner does the work.",
+  "founderText": "5+ years in operations: a pharmaceutical distributor, a hypermarket opened from zero, and 3+ years in inventory and goods receiving inside one of the largest retail operations in Pakistan. I've seen how receipts, shipments, devices and approvals actually move, and where money and time quietly leak.\n\nI diagnose, specify and check. I don't build, host or maintain software. The technical firm you choose does that, and it is responsible for its own work.",
   "ctaHeading": "Have a technology decision on the table?",
   "ctaText": "Most owners buy first and ask questions later. You're checking before you spend. That's rare. Bring the problem or the vendor proposal to a 30-minute call, no charge.",
   "heroSource": "Source: OECD Digital Economy and Society Outlook, November 2026",
