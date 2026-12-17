@@ -7,7 +7,7 @@
       "hook": "One mismatched document can hold a shipment at customs. The firm was paying for software built for the whole industry, not for the way it actually works.",
       "clientStatus": "A freight forwarding firm in Spain. Client name confidential.",
       "question": "Where is the firm losing the most time, and should it keep paying for generic software, move to an expensive enterprise platform, or build something that fits?",
-      "hurt": "Every shipment moves with several documents: bill of lading, commercial invoice, packing list, customs declaration. Staff checked them against each other by hand. One detail that didn't match could turn into a customs delay, a fine and extra cost.\n\nThe firm already had software, but it was built for the whole industry, not for its own workflow. Smaller forwarders face the same document problems as large ones and pay solution providers for systems that don't fit, so much of that spend is wasted.",
+      "hurt": "Every shipment moves with several documents: bill of lading, commercial invoice, packing list, customs declaration. Staff checked them against each other manually. One detail that didn't match could turn into a customs delay, a fine and extra cost.\n\nThe firm already had software, but it was built for the whole industry, not for its own workflow. Smaller forwarders face the same document problems as large ones and pay solution providers for systems that don't fit, so much of that spend is wasted.",
       "scope": [
         "How documents move through the firm, from receipt to customs filing",
         "Where verification time goes, and what a mismatch costs",
@@ -18,7 +18,7 @@
         "The firm's own document workflow and current systems"
       ],
       "recommendation": "A system built for this firm's workflow that reads each shipment's documents, cross-checks them and flags any mismatch, with a person reviewing and approving every flagged case before it goes forward.",
-      "before": "Generic software, documents checked by hand",
+      "before": "Generic software, documents checked manually",
       "after": "Decision made, fit-for-purpose system sourced",
       "result": "The client decided against paying for a large enterprise platform and chose to build what its workflow actually needs. I sourced a local Spanish technology firm to develop it, and coordinated with the client through the decisions.",
       "context": [
