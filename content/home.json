@@ -1,6 +1,6 @@
 {
   "heroHeading": "Can your system tell you where your money is leaking?",
-  "heroSub": "Spreadsheets and old software hide stock that doesn't match, payments nobody can trace and work that moves too slowly. A 2024 study found critical errors in 94% of business spreadsheets. I find the real problem first, then structure the change, so you get enterprise-level control without enterprise-level spending.",
+  "heroSub": "In 2025, 52% of large companies used AI, against 20% of businesses overall. The OECD expects that gap to last unless smaller firms get the right support. I find the real problem first, then structure the change, so you get enterprise-level control without enterprise-level spending.",
   "heroPrimary": "Book my free 30-minute call",
   "heroSecondary": "See the assessments",
   "problemHeading": "Every vendor is selling. Nobody is checking for you.",
@@ -48,7 +48,7 @@
       "figure": "20% vs 52%",
       "label": "of firms with 10+ employees used AI in 2025, against 52% of firms with 250+. Smaller firms cite skills, cost and fitting AI into existing systems.",
       "source": "OECD estimate for member countries, 2025",
-      "url": ""
+      "url": "https://www.oecd.org/en/about/news/press-releases/2026/11/oecd-digital-economy-and-society-outlook-2026.html"
     }
   ],
   "method": [
@@ -84,7 +84,7 @@
   "founderText": "5+ years in operations: a pharmaceutical distributor, a hypermarket opened from zero, and 3+ years in inventory and goods receiving inside one of the largest retail operations in Pakistan. I've seen how receipts, shipments, devices and approvals actually move, and where money and time quietly leak.\n\nI diagnose, specify and oversee. Vetted technical partners build. I'll tell you plainly what I do myself and where a partner does the work.",
   "ctaHeading": "Have a technology decision on the table?",
   "ctaText": "Thirty minutes, no charge. Bring the problem or the vendor proposal. You'll leave knowing the right questions to ask before you sign.",
-  "heroSource": "Source: Frontiers of Computer Science study, 2024",
+  "heroSource": "Source: OECD Digital Economy and Society Outlook, November 2026",
   "argument": {
     "heading": "Enterprise-level control, without enterprise-level spending",
     "intro": "Most businesses don't need more software. The software they have doesn't match how they actually work, or the team never got the time to learn it.",
