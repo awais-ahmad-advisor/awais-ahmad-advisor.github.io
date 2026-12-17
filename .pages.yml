@@ -155,7 +155,9 @@ content:
     path: content/home.json
     format: json
     fields:
+      - { name: heroWho, label: Line after your role (top label), type: string }
       - { name: heroHeading, label: Hero headline, type: text }
+      - { name: heroDiff, label: What makes you different (under headline), type: text }
       - { name: heroSub, label: Hero subheading, type: text }
       - { name: heroPrimary, label: Main button text, type: string }
       - { name: heroSecondary, label: Second button text, type: string }
