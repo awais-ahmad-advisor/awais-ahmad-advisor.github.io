@@ -166,5 +166,35 @@
       }
     ],
     "note": "This is what the work aims for. Results are measured, never promised."
+  },
+  "glance": {
+    "label": "At a glance",
+    "heading": "Everything on one page",
+    "items": [
+      {
+        "title": "Who I work for",
+        "text": "Retail, distribution and logistics businesses, including freight forwarders, with roughly 10 to 200 people."
+      },
+      {
+        "title": "The problem",
+        "text": "Money leaks through stock that doesn't match, documents checked manually and software the team barely uses. Meanwhile, AI is being sold to you from every direction."
+      },
+      {
+        "title": "What I do",
+        "text": "Think of a house inspector. Before you buy, he checks the roof and the wiring and tells you what it's really worth. He doesn't sell houses or build them. I do that for your software and AI decisions."
+      },
+      {
+        "title": "What you get",
+        "text": "A 2–3 week assessment that ends in a one-page decision memo: fix what you have, buy something new, or skip it, with the costs over three years."
+      },
+      {
+        "title": "Proof",
+        "text": "Document checks for a freight forwarder in Spain. An e-government assessment in Morocco. More than 5 years inside retail and distribution operations."
+      },
+      {
+        "title": "How I'm paid",
+        "text": "Only by clients. No commissions, no referral fees. The firm you choose builds the software and is responsible for its own work."
+      }
+    ]
   }
 }

@@ -176,6 +176,19 @@ content:
               - { name: source, label: Source name, type: string }
               - { name: url, label: Source link, type: string }
           - { name: close, label: Closing line, type: text }
+      - name: glance
+        label: At a glance (one-page summary)
+        type: object
+        fields:
+          - { name: label, label: Small label, type: string }
+          - { name: heading, label: Heading, type: string }
+          - name: items
+            label: Boxes
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
       - name: scene
         label: Picture this (scenes)
         type: object

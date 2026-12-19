@@ -35,6 +35,8 @@ const aiCheck = () => H.aiCheck ? `<section class="band alt"><div class="wrap"><
 
 const scene = () => H.scene ? `<section class="band"><div class="wrap"><p class="lbl">${E(H.scene.label)}</p><h2>${E(H.scene.heading)}</h2><div class="arg">${H.scene.scenes.map(s => `<div><h3>${E(s.title)}</h3><p class="lead" style="font-size:1.12rem">${E(s.text)}</p></div>`).join('')}</div>${H.scene.note ? `<p class="muted" style="margin-top:20px">${E(H.scene.note)}</p>` : ''}</div></section>` : '';
 
+const glance = () => H.glance ? `<section class="band alt"><div class="wrap"><p class="lbl">${E(H.glance.label)}</p><h2>${E(H.glance.heading)}</h2><div class="glance">${H.glance.items.map(g => `<div><h3>${E(g.title)}</h3><p>${E(g.text)}</p></div>`).join('')}</div><div class="ctas">${primary()}</div></div></section>` : '';
+
 const memo = `<div class="memo" role="img" aria-label="Sample decision memo">
 <div class="hd"><span>Decision memo</span><span>Opportunity assessment</span></div>
 <h3>Proposal under review: new software for one workflow</h3>
@@ -128,6 +130,7 @@ ${minis.length ? `<p class="lbl" style="margin-top:32px">More assessments</p><di
 <div><h3>How long</h3><p>30 minutes. No charge.</p></div>
 <div><h3>Who it suits</h3><p>Owners and executives who approve the spend, in businesses of roughly 10 to 200 people.</p></div>
 <div>${primary()}</div></div></section>
+${glance()}
 ${arg()}
 ${aiCheck()}
 <section class="band alt"><div class="wrap"><p class="lbl">The problem</p><h2>${E(H.problemHeading)}</h2><p>${E(H.problemIntro)}</p>
